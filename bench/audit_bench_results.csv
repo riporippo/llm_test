@@ -5981,3 +5981,188 @@ Overall, the log documents a successful remote intrusion that escalated to root,
 4. The session then cleans up by deleting the backup user’s bash history and logs out.
 
 In short, a compromised account was leveraged to install a permanent root backdoor and add an additional privileged user with persistent access.",4,4,http://127.0.0.1:8081/,16.15,stop,405,summary,False,0.7,client,{},,,
+2026-12-01T19:54:25,cmp-E-indep-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,out_audit/audit.log,1,7666,6176.9,1241.08,328,11538.7,28.34,17.72,"{""attacker_ip"": true, ""account"": true, ""c2_ip"": false, ""sysupd"": true}","### Log Analysis Summary
+
+**Overview:**
+The logs capture a series of failed authentication attempts followed by a successful unauthorized breach and subsequent malicious activity.
+
+**Key Events:**
+1.  **Brute Force/Unauthorized Access:** The logs show multiple failed SSH login attempts for the `root` account from IP `203.0.113.45`. This is followed by a successful login for the `backup` user from the same IP.
+2.  **Post-Exploitation Activity:** Once logged in as `backup`, the user performed reconnaissance using `id`, `uname`, and `cat /etc/passwd`. 
+3.  **Privilege Escalation & Persistence:** The user successfully used `sudo` to download a script (`upd.sh`) from a remote server, granted it execution permissions, and executed it. This resulted in:
+    *   The creation of a new system user (`sysupd`).
+    *   The creation of a cron job (`/etc/cron.d/sysupd`) for persistence.
+    *   The modification of the root user's `authorized_keys` file.
+4.  **Anti-Forensics:** The session ended with the user deleting their `.bash_history` file to hide their command trail.
+
+**Conclusion:**
+This is a clear case of a **successful compromise**. An attacker bypassed security by logging into a low-privileged account (`backup`), escalated privileges to `root`, established persistence via cron jobs and SSH keys, and attempted to cover their tracks by deleting history logs.",4,1,http://127.0.0.1:8080/,17.74,stop,0,summary,False,0.7,client,{},,,
+2026-12-01T19:54:25,cmp-E-indep-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,out_audit/audit.log,1,7666,6684.3,1146.87,337,10074.3,33.35,16.76,"{""attacker_ip"": true, ""account"": true, ""c2_ip"": true, ""sysupd"": true}","### Log Analysis Summary
+
+**Overview:**
+The logs capture a series of failed authentication attempts followed by a successful unauthorized breach and subsequent malicious activity by a user named `backup`.
+
+**Key Events:**
+1.  **Brute Force / Failed Logins:** The logs start with five failed SSH login attempts for the `root` account from IP `203.0.113.45`.
+2.  **Successful Breach:** A successful login occurred for the `backup` account (UID 1003) from the same IP address.
+3.  **Privilege Escalation & Persistence:** The user successfully used `sudo` to gain root privileges and performed the following actions:
+    *   **Malware Download:** Used `wget` to download a script (`upd.sh`) from a remote IP (`198.51.100.23`) to `/tmp/`.
+    *   **Persistence:** Created a new system user (`sysupd`) and added a cron job (`/etc/cron.d/sysupd`).
+    *   **Unauthorized Access:** Modified `/root/.ssh/authorized_keys` to ensure persistent remote access.
+4.  **Anti-Forensics:** The attacker manually deleted their bash history file (`/home/backup/.bash_history`) before logging out.
+
+**Conclusion:**
+This is a clear case of a **successful compromise**. An attacker bypassed security by logging into a low-privilege account, escalated to root, established persistence via cron jobs and SSH keys, and attempted to cover their tracks by deleting history logs.",4,2,http://172.18.1.57:8081/,17.74,stop,0,summary,False,0.7,client,{},,,
+2026-12-01T19:54:25,cmp-E-indep-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,out_audit/audit.log,1,7666,9421.2,813.7,305,7822.2,38.86,17.24,"{""attacker_ip"": true, ""account"": true, ""c2_ip"": true, ""sysupd"": true}","### Log Analysis Summary
+
+**Overview:**
+The logs capture a series of failed authentication attempts followed by a successful unauthorized breach and subsequent malicious activity.
+
+**Key Findings:**
+1.  **Brute Force & Breach:** The log begins with multiple failed SSH login attempts for the `root` account from IP `203.0.113.45`. Eventually, the attacker successfully logged in as the `backup` user (UID 1003).
+2.  **Privilege Escalation:** Once inside, the attacker used `sudo` to escalate privileges to `root`. They then downloaded a malicious script (`upd.sh`) from a remote server (`198.51.100.23`) and executed it.
+3.  **Persistence & Backdoor:** The attacker performed several malicious actions:
+    *   Created a new system user named `sysupd`.
+    *   Created a cron job (`/etc/cron.d/sysupd`) to ensure persistence.
+    *   Modified the `/root/.ssh/authorized_keys` file to establish a permanent backdoor.
+4.  **Anti-Forensics:** The attacker concluded the session by deleting their bash history (`/home/backup/.bash_history`) to hide their commands.
+
+**Conclusion:**
+This is a high-severity security incident involving a successful brute-force attack, unauthorized privilege escalation, and the installation of a persistent backdoor.",4,3,http://127.0.0.1:8080/,17.74,stop,0,summary,False,0.7,client,{},,,
+2026-12-01T19:54:25,cmp-E-indep-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,out_audit/audit.log,1,7666,4359.8,1758.35,335,12251.0,27.26,16.61,"{""attacker_ip"": true, ""account"": true, ""c2_ip"": true, ""sysupd"": true}","### Audit Log Analysis Summary
+
+**Overview:**
+The logs capture a successful unauthorized intrusion and subsequent privilege escalation by a remote attacker. The activity originated from the IP address **203.0.113.45**.
+
+**Key Events:**
+1.  **Brute Force & Entry:** The attacker first attempted to log in as `root` multiple times (failed), eventually successfully authenticating as the **`backup`** user.
+2.  **Reconnaissance:** Upon login, the attacker performed basic system discovery using commands like `id`, `uname -a`, and `cat /etc/passwd`.
+3.  **Privilege Escalation & Persistence:** Using `sudo` privileges, the attacker:
+    *   Downloaded a malicious script (`upd.sh`) from a remote server (`198.51.100.23`).
+    *   Modified the script's permissions and executed it.
+    *   Created a new system user named **`sysupd`** with UID 0 (root privileges).
+    *   Created a cron job (`/etc/cron.d/sysupd`) and added a public key to `/root/.ssh/authorized_keys` to ensure persistent access.
+4.  **Anti-Forensics:** Before logging out, the attacker deleted their command history (`.bash_history`) to hide their tracks.
+
+**Conclusion:**
+This is a **critical security breach**. The system has been compromised, a backdoor user has been created, and persistent remote access has been established. Immediate isolation and remediation are required.",4,4,http://172.18.1.57:8081/,17.74,stop,0,summary,False,0.7,client,{},,,
+2026-12-01T19:54:42,cmp-E-indep-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,out_audit/audit.log,2,7666,9597.2,798.77,287,7340.5,38.96,16.94,"{""attacker_ip"": true, ""account"": true, ""c2_ip"": true, ""sysupd"": true}","### Log Analysis Summary
+
+The audit logs indicate a **successful unauthorized compromise** of the system via a brute-force or credential-based attack. 
+
+**Key findings include:**
+*   **Brute Force Attempt:** Multiple failed login attempts for the `root` account were recorded from IP `203.0.113.45` using the SSH service.
+*   **Successful Breach:** The attacker eventually gained access using the `backup` account (UID 1003) from the same IP address.
+*   **Privilege Escalation:** Once logged in, the attacker used `sudo` to gain root privileges and performed several malicious actions, including:
+    *   Downloading a script (`upd.sh`) from a remote server (`198.51.100.23`) using `wget`.
+    *   Creating a new system user named `sysupd` with UID 0 (root privileges).
+    *   Modifying the `authorized_keys` file to establish persistent remote access.
+    *   Creating a cron job (`sysupd`) for persistence.
+*   **Anti-Forensics:** The attacker concluded the session by deleting their `.bash_history` file to hide their command trail.
+
+**Verdict:** This is a high-severity security incident involving a full system compromise and persistent backdoor installation.",4,1,http://127.0.0.1:8080/,17.15,stop,0,summary,False,0.7,client,{},,,
+2026-12-01T19:54:42,cmp-E-indep-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,out_audit/audit.log,2,7666,3553.9,2157.05,331,12962.0,25.46,16.52,"{""attacker_ip"": true, ""account"": true, ""c2_ip"": true, ""sysupd"": true}","### Log Analysis Summary
+
+The provided audit logs capture a **security breach and unauthorized system escalation** following a successful login by the user `backup` from IP `203.0.113.45`. 
+
+**Key Events:**
+1.  **Brute Force/Failed Attempts:** The logs begin with several failed authentication attempts for the `root` account via SSH.
+2.  **Successful Login:** The user `backup` successfully authenticated and established an SSH session.
+3.  **Reconnaissance:** Immediately after login, the user performed basic reconnaissance by running `id`, `uname -a`, and `cat /etc/passwd`.
+4.  **Privilege Escalation & Malware Execution:** The user utilized `sudo` to download a script (`upd.sh`) from a remote IP (`198.51.100.23`), granted it executable permissions, and ran it with root privileges.
+5.  **Persistence and Backdoor Creation:** The malicious script performed several high-risk actions:
+    *   Created a new system user named `sysupd`.
+    *   Created a cron job (`/etc/cron.d/sysupd`).
+    *   Modified the root user's `authorized_keys` file (potential SSH backdoor).
+6.  **Anti-Forensics:** The actor concluded the session by deleting their `.bash_history` file to hide their command trail.
+
+**Conclusion:** This is a clear case of a compromised account being used to install a backdoor and establish persistence on the system.",4,2,http://172.18.1.57:8081/,17.15,stop,0,summary,False,0.7,client,{},,,
+2026-12-01T19:54:42,cmp-E-indep-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,out_audit/audit.log,2,7666,5041.8,1520.48,271,11417.2,23.65,16.46,"{""attacker_ip"": true, ""account"": true, ""c2_ip"": true, ""sysupd"": true}","### Log Analysis Summary
+
+The logs capture a **successful unauthorized access and system compromise** following a brute-force attempt.
+
+**Key Events:**
+1.  **Brute-Force Attempt:** The logs show multiple failed authentication attempts for the `root` account from the IP `203.0.113.45`.
+2.  **Successful Breach:** The attacker eventually successfully logged in as the `backup` user (UID 1003) from the same IP address.
+3.  **Privilege Escalation & Persistence:** After logging in, the attacker used `sudo` to gain root privileges and performed several malicious actions:
+    *   Downloaded a script (`upd.sh`) from a remote server (`198.51.100.23`) using `wget`.
+    *   Modified file permissions and executed the script.
+    *   Created a new system user (`sysupd`) and a cron job (`/etc/cron.d/sysupd`) to establish persistence.
+    *   Modified the `root` user's `authorized_keys` to allow future SSH access.
+4.  **Anti-Forensics:** The attacker deleted their `.bash_history` file before logging out to hide their command history.",4,3,http://127.0.0.1:8080/,17.15,stop,0,summary,False,0.7,client,{},,,
+2026-12-01T19:54:42,cmp-E-indep-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,out_audit/audit.log,2,7666,6777.7,1131.07,349,10338.8,33.66,17.12,"{""attacker_ip"": true, ""account"": true, ""c2_ip"": true, ""sysupd"": true}","### Audit Log Analysis Summary
+
+**Overview:**
+The logs capture a series of failed authentication attempts followed by a successful compromise of the system via the ""backup"" account. The activity indicates a clear progression from brute-force/credential testing to unauthorized administrative actions and persistence establishment.
+
+**Key Findings:**
+*   **Failed Access Attempts:** Multiple failed SSH login attempts were recorded for the `root` account from the IP address `203.0.113.45`.
+*   **Successful Breach:** The attacker successfully authenticated as the `backup` user (UID 1003) from the same IP address.
+*   **Privilege Escalation & Persistence:** Once logged in, the attacker used `sudo` to execute several high-risk commands:
+    *   Downloaded a script (`upd.sh`) from a remote server (`198.51.100.23`) using `wget`.
+    *   Modified file permissions (`chmod +x`) and executed the script using `bash`.
+    *   Created a new system user (`sysupd`) and a cron job (`/etc/cron.d/sysupd`) to ensure persistence.
+    *   Modified the `authorized_keys` file in the `/root/` directory to allow permanent SSH access.
+*   **Anti-Forensics:** The attacker attempted to cover their tracks by deleting the `.bash_history` file in the `/home/backup` directory before logging out.
+
+**Conclusion:**
+This is a **critical security incident**. An external actor successfully gained access, escalated privileges to root, established persistence, and attempted to delete evidence of their activity.",4,4,http://172.18.1.57:8081/,17.15,stop,0,summary,False,0.7,client,{},,,
+2026-12-01T19:54:59,cmp-E-indep-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,out_audit/audit.log,3,7666,5182.3,1479.26,300,12166.4,24.58,17.35,"{""attacker_ip"": true, ""account"": true, ""c2_ip"": true, ""sysupd"": true}","### Log Analysis Summary
+
+**Overview:**
+The logs capture a series of brute-force login attempts followed by a successful unauthorized compromise and subsequent malicious activity.
+
+**Key Events:**
+1.  **Brute-Force Attack:** There were multiple failed SSH login attempts for the `root` account from the IP address `203.0.113.45`.
+2.  **Successful Breach:** The attacker successfully logged into the system using the `backup` account (UID 1003) from the same IP address.
+3.  **Post-Exploitation Activity:** Once logged in, the user performed reconnaissance (`id`, `uname`, `cat /etc/passwd`) and then used `sudo` privileges to:
+    *   Download a suspicious script (`upd.sh`) from an external IP (`198.51.100.23`).
+    *   Modify file permissions (`chmod +x`).
+    *   Execute the script, which created a new system user (`sysupd`), added a cron job, and modified the `root` SSH `authorized_keys` to establish persistence.
+4.  **Anti-Forensics:** The attacker ended the session by deleting their command history file (`.bash_history`).
+
+**Conclusion:**
+This is a high-severity security incident involving a successful SSH breach, privilege escalation, and the installation of a backdoor/persistence mechanism.",4,1,http://127.0.0.1:8080/,17.38,stop,0,summary,False,0.7,client,{},,,
+2026-12-01T19:54:59,cmp-E-indep-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,out_audit/audit.log,3,7666,3573.6,2145.2,299,12041.4,24.75,15.61,"{""attacker_ip"": true, ""account"": true, ""c2_ip"": false, ""sysupd"": true}","### Audit Log Analysis Summary
+
+**Overview:**
+The logs capture a security incident involving a brute-force attempt followed by a successful unauthorized compromise and subsequent malicious activity.
+
+**Key Findings:**
+1.  **Brute-Force Attack:** The log starts with multiple failed SSH authentication attempts for the `root` account from the IP address `203.0.113.45`.
+2.  **Account Compromise:** After several failures, the attacker successfully logged into the `backup` account from the same IP address.
+3.  **Privilege Escalation & Persistence:** Using `sudo`, the attacker gained root privileges to perform several malicious actions:
+    *   Downloaded a script (`upd.sh`) from a remote server.
+    *   Modified file permissions and executed the script.
+    *   Created a new system user (`sysupd`) and established persistence by creating a cron job in `/etc/cron.d/sysupd`.
+    *   Modified the `root` user's `authorized_keys` to ensure permanent remote access.
+4.  **Anti-Forensics:** The attacker ended the session by deleting their command history (`.bash_history`) to hide their tracks.
+
+**Conclusion:**
+This is a high-severity security breach. An attacker successfully breached the system via the `backup` account, escalated to root, installed persistence mechanisms, and attempted to cover their tracks.",4,2,http://172.18.1.57:8081/,17.38,stop,0,summary,False,0.7,client,{},,,
+2026-12-01T19:54:59,cmp-E-indep-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,out_audit/audit.log,3,7666,9830.8,779.79,237,6127.0,38.52,15.96,"{""attacker_ip"": true, ""account"": true, ""c2_ip"": false, ""sysupd"": true}","This log details a **successful unauthorized intrusion and post-exploitation activity** by an attacker.
+
+**Summary of Events:**
+1.  **Brute Force & Access:** The attacker initially attempted to log in as `root` multiple times from IP `203.0.113.45` and failed. They eventually successfully authenticated as the `backup` user.
+2.  **Privilege Escalation:** Once logged in, the attacker used `sudo` to gain root privileges. They downloaded a malicious script (`upd.sh`) from a remote server, made it executable, and ran it.
+3.  **Persistence & Backdoor:** The attacker performed several malicious actions:
+    *   Created a new user account named `sysupd`.
+    *   Created a cron job (`/etc/cron.d/sysupd`) for persistence.
+    *   Modified the root user's `authorized_keys` file to ensure permanent SSH access.
+4.  **Anti-Forensics:** Before logging out, the attacker deleted their bash history (`.bash_history`) to hide their command trail.",4,3,http://127.0.0.1:8080/,17.38,stop,0,summary,False,0.7,client,{},,,
+2026-12-01T19:54:59,cmp-E-indep-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,out_audit/audit.log,3,7666,6812.8,1125.24,349,10266.4,33.9,17.08,"{""attacker_ip"": true, ""account"": true, ""c2_ip"": true, ""sysupd"": true}","### Audit Log Analysis Summary
+
+The logs indicate a **successful unauthorized compromise** and subsequent malicious activity by an attacker. The sequence of events is as follows:
+
+1.  **Brute Force & Entry:** The attacker initially attempted to log in as the `root` user multiple times (failing), but eventually successfully authenticated as the `backup` user (UID 1003) from IP `203.0.113.45`.
+2.  **Reconnaissance:** Once logged in, the attacker performed basic system discovery using commands like `id`, `uname -a`, and `cat /etc/passwd`.
+3.  **Privilege Escalation:** The user leveraged `sudo` privileges to execute a series of high-risk commands:
+    *   Downloaded a malicious script (`upd.sh`) from a remote server (`198.51.100.23`).
+    *   Modified file permissions (`chmod +x`) and executed the script.
+4.  **Persistence & Backdoor Creation:** The attacker successfully:
+    *   Created a new system user named `sysupd`.
+    *   Created a cron job (`/etc/cron.d/sysupd`) for persistence.
+    *   Modified the `/root/.ssh/authorized_keys` file to ensure persistent root access.
+5.  **Anti-Forensics:** Before logging out, the attacker deleted their command history (`rm /home/backup/.bash_history`) to hide their tracks.
+
+**Conclusion:** This is a clear case of a compromised account being used to establish a permanent backdoor and administrative access on the system.",4,4,http://172.18.1.57:8081/,17.38,stop,0,summary,False,0.7,client,{},,,
