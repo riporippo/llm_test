@@ -257,7 +257,7 @@ def main():
     ap.add_argument("--temperature", type=float, default=0.0)
     ap.add_argument("--max-tokens", type=int, default=1024)
     ap.add_argument("--think", action="store_true", help="推論（thinking）を有効にする")
-    ap.add_argument("--reasoning-effort", choices=["low", "medium", "high"], help="gpt-oss 系の推論の深さ")
+    ap.add_argument("--reasoning-effort", help="推論の深さ（gpt-oss は low/medium/high，Inkling 2 は none〜max など）")
     ap.add_argument("--timeout", type=int, default=600)
     ap.add_argument("--data-dir", default=os.path.join(HERE, "bfcl_data"))
     ap.add_argument("--csv", default="tool_bench_results.csv")

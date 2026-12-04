@@ -209,6 +209,106 @@
         ]
       },
       "note": "推論の深さ low、temperature 1.0"
+    },
+    {
+      "name": "minicpm5-15b-a2.5b",
+      "hf": "openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M",
+      "server_extra": {
+        "all": [
+          "-ngl",
+          "99",
+          "--device",
+          "CUDA0",
+          "--min-p",
+          "0"
+        ],
+        "quiz": [
+          "-c",
+          "24576"
+        ]
+      },
+      "phases": [
+        "quiz",
+        "tool",
+        "mt",
+        "agent"
+      ],
+      "note": "2026-11 公開．15B（活性 2.5B）の MoE，9.1GB．Head の GPU 単体の候補（--device CUDA0）．llama.cpp b12847 以降が必要．推論は送信側で切る（enable_thinking=false）"
+    },
+    {
+      "name": "inkling2-mini",
+      "hf": "unsloth/Inkling-2-Mini-GGUF:UD-Q4_K_M",
+      "server_extra": {
+        "all": [
+          "-ngl",
+          "99"
+        ],
+        "quiz": [
+          "-c",
+          "24576"
+        ]
+      },
+      "bench_extra": {
+        "quiz": [
+          "--reasoning-effort",
+          "low"
+        ],
+        "tool": [
+          "--reasoning-effort",
+          "low"
+        ],
+        "mt": [
+          "--reasoning-effort",
+          "low"
+        ],
+        "agent": [
+          "--reasoning-effort",
+          "low"
+        ]
+      },
+      "phases": [
+        "quiz",
+        "tool",
+        "mt",
+        "agent"
+      ],
+      "note": "2026-11 公開．26.4B（活性 3.4B，ループで実効 5.4B）の MoE，16.6GB．Worker の GPU 単体の候補．精度は RPC 越しでも同じなので，ここでは2台に分けて測る（速度は独立したサーバーで別に測る）．推論の深さ low"
+    },
+    {
+      "name": "gemma4-26b-a4b-iq4xs",
+      "hf": "unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS",
+      "server_extra": {
+        "all": [
+          "-ngl",
+          "99",
+          "--device",
+          "CUDA0"
+        ]
+      },
+      "phases": [
+        "quiz",
+        "tool",
+        "mt",
+        "agent"
+      ],
+      "note": "Gemma 4 26B-A4B を 13.6GB に縮めた版．Head の GPU 単体に載るかの候補（Q4_K_M は 88.5%，誤検知 0）"
+    },
+    {
+      "name": "qwen3.6b-q3",
+      "hf": "unsloth/Qwen3.6-35B-A3B-GGUF:UD-Q3_K_XL",
+      "server_extra": {
+        "all": [
+          "-ngl",
+          "99"
+        ]
+      },
+      "phases": [
+        "quiz",
+        "tool",
+        "mt",
+        "agent"
+      ],
+      "note": "Qwen3.6-35B-A3B を 16.8GB に縮めた版．Worker の GPU 単体の候補（Q4 は 91.8%，誤検知 0．縮めた分の精度の低下を確かめる）"
     }
   ]
 }

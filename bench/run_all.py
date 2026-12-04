@@ -90,6 +90,22 @@ PHASES = {
         "script": "tool_bench.py",
         "bench": ["--limit", "50", "--parallel", "4"],
     },
+    "mt": {  # 複数手順のツール呼び出し（BFCL multi_turn）．1人あたりの文脈長 32k
+        "prefix": "mt-",
+        "server": ["-c", "32768", "-np", "1", "--jinja"],
+        "drop_common": ["--ctx-checkpoints", "--cache-ram"],  # エージェントと同じくキャッシュを使う
+        "logs": None,
+        "script": "multi_turn_bench.py",
+        "bench": ["--limit", "50"],
+    },
+    "mt4": {
+        "prefix": "mt4-",
+        "server": ["-c", "98304", "-np", "4", "--jinja"],
+        "drop_common": ["--ctx-checkpoints", "--cache-ram"],  # エージェントと同じくキャッシュを使う
+        "logs": None,
+        "script": "multi_turn_bench.py",
+        "bench": ["--limit", "50", "--parallel", "4"],
+    },
     "speed1": {
         "prefix": "research1-",
         "server": ["-c", "8192", "-np", "1"],
@@ -222,7 +238,7 @@ def main() -> None:
             sys.exit(f"{base} で既に何かが動いています。先に止めてください（別の llama-server が残っていませんか）")
 
     done = set() if a.force else (done_labels(a.csv) | done_labels("agent_bench_results.csv")
-                                   | done_labels("tool_bench_results.csv"))
+                                   | done_labels("tool_bench_results.csv") | done_labels("multi_turn_bench_results.csv"))
     stamp = dt.datetime.now().strftime("%Y%m%d-%H%M")
     summary_path = f"logs/run_all_{stamp}.csv"
     summary = []

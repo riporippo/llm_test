@@ -22,7 +22,7 @@ submit_answer で結論を提出する。llama-server は --jinja 付きで起�
   tool_calls          道具を呼んだ回数
   bad_calls           形式の誤り（存在しない道具、引数が JSON でない、引数の不足・誤り）
   repeat_calls        まったく同じ呼び出しの繰り返し
-  steps               モデルを呼んだ回数
+  steps               モデルを呼んだ回数（--runs 2 以上なら，終わりに pass@k と pass^k も出す）
   wall_s              1問にかかった時間
   gen_tps             生成速度（その問題の全呼び出しの合計から計算）
   cache_rate          入力のうちキャッシュから読んだ割合
@@ -279,7 +279,8 @@ def main():
     ap.add_argument("--max-tokens", type=int, default=2048, help="1回の生成の上限")
     ap.add_argument("--temperature", type=float, default=0.7)
     ap.add_argument("--think", action="store_true", help="推論（thinking）を有効にする")
-    ap.add_argument("--reasoning-effort", choices=["low", "medium", "high"], help="gpt-oss 系の推論の深さ")
+    ap.add_argument("--reasoning-effort", help="推論の深さ（gpt-oss は low/medium/high，Inkling 2 は none〜max など）")
+    ap.add_argument("--pass-threshold", type=float, default=0.85, help="pass@k・pass^k で「解けた」とみなす得点率")
     ap.add_argument("--timeout", type=int, default=900, help="1回の呼び出しの上限（秒）")
     ap.add_argument("--episode-timeout", type=int, default=1800, help="1問の上限（秒）")
     ap.add_argument("--csv", default="agent_bench_results.csv")
@@ -365,6 +366,15 @@ def main():
           f"  全体 {total_s:.0f} 秒")
     if tps:
         print(f"生成速度: 中央値 {statistics.median(tps):.1f} tok/s、最小 {min(tps):.1f} tok/s")
+    if a.runs > 1:
+        # 問題ごとに runs 回をまとめる．「解けた」= 得点率が --pass-threshold 以上
+        by = {}
+        for r in rows:
+            by.setdefault(r["log"], []).append(r["score"] / r["score_max"] >= a.pass_threshold if r["score_max"] else False)
+        at = sum(1 for v in by.values() if any(v)) / len(by)
+        hat = sum(1 for v in by.values() if all(v) and len(v) == a.runs) / len(by)
+        print(f"安定性（得点率 {100 * a.pass_threshold:.0f}% 以上を「解けた」とする）: pass@{a.runs} {100 * at:.0f}%"
+              f"（1回でも解けた問題）、pass^{a.runs} {100 * hat:.0f}%（{a.runs} 回とも解けた問題）／{len(by)} 問")
     print(f"キャッシュ: 入力の {100 * sum(r['cache_n'] for r in rows) / max(1, sum(r['cache_n'] + r['prompt_n'] for r in rows)):.0f}% をキャッシュから読んだ")
     save_csv(a.csv, rows)
     print(f"saved: {a.csv}（{len(rows)} 行追記）  やり取り: {tr_path}")

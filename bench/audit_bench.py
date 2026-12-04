@@ -379,7 +379,7 @@ def main():
 	parser.add_argument("--top-k", type=int, help="モデルの推奨値があれば指定する")
 	parser.add_argument("--top-p", type=float)
 	parser.add_argument("--repeat-penalty", type=float, help="同じ語の繰り返しを抑える（LFM2.5 の推奨は 1.05）")
-	parser.add_argument("--reasoning-effort", choices=["low", "medium", "high"], help="gpt-oss 系の推論の深さ")
+	parser.add_argument("--reasoning-effort", help="推論の深さ（gpt-oss は low/medium/high，Inkling 2 は none〜max など）")
 	parser.add_argument("--client-timing", action="store_true",
 		help="速度をストリーミングで手元で計る。vLLM・SGLang など timings を返さないエンジンや、エンジン同士の比較で使う")
 	parser.add_argument("--runs", type=int, default=3, help="測定回数（このほかにウォームアップ1回）")
