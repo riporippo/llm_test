@@ -273,6 +273,8 @@ def solve(root, url, model, entry, opt, log):
             try:
                 body, lat = post(url, payload, opt["timeout"])
             except Exception as ex:
+                if "Failed to parse tool call" in str(ex):  # モデルが壊れた JSON を出し，サーバーが読めなかった
+                    return finish(False, ti, f"形式の誤り（サーバーがツール呼び出しを読めない）: {ex}"[:200])
                 return finish(False, ti, f"通信エラー: {ex}"[:200])
             st["steps"] += 1
             st["lat"] += lat

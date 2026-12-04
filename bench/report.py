@@ -297,18 +297,27 @@ def agent_report(path, md, min_tps):
     with open(path, newline="", encoding="utf-8") as f:
         for r in csv.DictReader(f):
             by.setdefault(r["label"], collections.OrderedDict())[(r["log"], r["run"])] = r  # 測り直しは新しいほうで置き換え
-    head = ["label", "精度", "正答率", "提出できた", "pass@k", "pass^k", "道具/問", "形式の誤り", "1問の時間", "生成 中央値",
+    head = ["label", "精度", "正答率", "誤検知", "提出できた", "pass@k", "pass^k", "道具/問", "形式の誤り", "1問の時間", "生成 中央値",
             "生成 最小", "速度の合否"]
     rows = []
     for label, d in by.items():
         rs = list(d.values())
         at, hat = pass_k(rs, "log", lambda r: int(r["score_max"]) > 0 and int(r["score"]) / int(r["score_max"]) >= 0.85)
         sc, mx = sum(int(r["score"]) for r in rs), sum(int(r["score_max"]) for r in rs)
+        # 誤検知：侵害なしのログで，提出した答えが「侵害あり」だった回（答えずに終わった回は数えない）
+        clean = [r for r in rs if "侵害なしと判定" in (r.get("check") or "")]
+
+        def said_compromised(r):
+            try:
+                return (json.loads(r.get("final") or "null") or {}).get("compromised") is True
+            except (ValueError, AttributeError):
+                return False
+        fp = sum(1 for r in clean if said_compromised(r))
         calls = sum(int(r["tool_calls"]) for r in rs)
         bad = sum(int(r["bad_calls"]) for r in rs)
         tps = [float(r["gen_tps"]) for r in rs if float(r["gen_tps"] or 0) > 0]
         rows.append([
-            label, f"{sc}/{mx}", fmt(100 * sc / mx, 1, "%") if mx else "―",
+            label, f"{sc}/{mx}", fmt(100 * sc / mx, 1, "%") if mx else "―", f"{fp}/{len(clean)}",
             f"{sum(1 for r in rs if r['outcome'] == 'submitted')}/{len(rs)}", at, hat,
             fmt(calls / len(rs), 1), fmt(100 * bad / calls, 1, "%") if calls else "―",
             fmt(med([float(r["wall_s"]) for r in rs]), 0, " 秒"),
