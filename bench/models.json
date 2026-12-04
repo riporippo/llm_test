@@ -309,6 +309,96 @@
         "agent"
       ],
       "note": "Qwen3.6-35B-A3B を 16.8GB に縮めた版．Worker の GPU 単体の候補（Q4 は 91.8%，誤検知 0．縮めた分の精度の低下を確かめる）"
+    },
+    {
+      "name": "minicpm5-15b-a2.5b-think",
+      "hf": "openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M",
+      "server_extra": {
+        "all": [
+          "-ngl",
+          "99",
+          "--device",
+          "CUDA0",
+          "--min-p",
+          "0"
+        ],
+        "quiz": [
+          "-c",
+          "32768"
+        ]
+      },
+      "bench_extra": {
+        "quiz": [
+          "--think",
+          "--max-tokens",
+          "16384"
+        ],
+        "tool": [
+          "--think",
+          "--max-tokens",
+          "8192"
+        ],
+        "mt": [
+          "--think",
+          "--max-tokens",
+          "8192"
+        ],
+        "agent": [
+          "--think",
+          "--max-tokens",
+          "8192"
+        ]
+      },
+      "phases": [
+        "quiz",
+        "tool",
+        "mt",
+        "agent"
+      ],
+      "note": "MiniCPM5 を推論ありで測り直す（推論なしでは道具を呼ばずに答えることが多かった）"
+    },
+    {
+      "name": "inkling2-mini-iq3",
+      "hf": "unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS",
+      "server_extra": {
+        "all": [
+          "-ngl",
+          "99",
+          "--device",
+          "CUDA0"
+        ],
+        "quiz": [
+          "-c",
+          "32768"
+        ]
+      },
+      "bench_extra": {
+        "quiz": [
+          "--reasoning-effort",
+          "low",
+          "--max-tokens",
+          "16384"
+        ],
+        "tool": [
+          "--reasoning-effort",
+          "low"
+        ],
+        "mt": [
+          "--reasoning-effort",
+          "low"
+        ],
+        "agent": [
+          "--reasoning-effort",
+          "low"
+        ]
+      },
+      "phases": [
+        "quiz",
+        "tool",
+        "mt",
+        "agent"
+      ],
+      "note": "Inkling 2 Mini を 11.7GB に縮めた版．Head の GPU 単体に載せて，両方のサーバーを同じモデルにする候補"
     }
   ]
 }

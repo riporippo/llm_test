@@ -191,6 +191,7 @@ def compare_report(path, md, min_tps):
 def tool_report(path, md, min_tps):
     """tool_bench_results.csv（BFCL のツール呼び出し）をラベルごとにまとめる"""
     import os
+    from tool_bench import FORMAT_PAT
     if not os.path.exists(path):
         return
     by = collections.OrderedDict()
@@ -198,7 +199,7 @@ def tool_report(path, md, min_tps):
         for r in csv.DictReader(f):
             by.setdefault(r["label"], collections.OrderedDict())[(r["category"], r["id"])] = r  # 測り直しは新しいほうで置き換え
     cats = ["simple", "multiple", "parallel", "parallel_multiple", "irrelevance"]
-    head = ["label", "同時"] + cats + ["平均", "形式の誤り", "応答 中央値", "生成 中央値", "生成 最小", "速度の合否"]
+    head = ["label", "同時"] + cats + ["平均", "形式の誤り", "呼ばずに回答", "応答 中央値", "生成 中央値", "生成 最小", "速度の合否"]
     rows = []
     for label, d in by.items():
         rs = list(d.values())
@@ -211,11 +212,15 @@ def tool_report(path, md, min_tps):
                 cells.append(f"{acc:.0f}%")
             else:
                 cells.append("―")
-        fmt_err = sum(1 for r in rs if "形式の誤り" in r["error"] or "JSON" in r["error"])
+        # 古い行は「本文に何か書いた」をすべて形式の誤りにしていたので，本文の形で分け直す
+        fmt_err = sum(1 for r in rs if "JSON" in r["error"]
+                      or ("形式の誤り" in r["error"] and FORMAT_PAT.search(r.get("content", ""))))
+        self_ans = sum(1 for r in rs if "本文で答えた" in r["error"]
+                       or ("形式の誤り" in r["error"] and not FORMAT_PAT.search(r.get("content", ""))))
         lat = [float(r["latency_s"]) for r in rs if r["latency_s"]]
         tps = [float(r["gen_tps"]) for r in rs if r["gen_tps"] and int(r["completion_tokens"] or 0) > 5]
         rows.append([label, rs[0].get("parallel", "")] + cells + [
-            fmt(sum(accs) / len(accs), 1, "%") if accs else "―", f"{fmt_err}/{len(rs)}",
+            fmt(sum(accs) / len(accs), 1, "%") if accs else "―", f"{fmt_err}/{len(rs)}", f"{self_ans}/{len(rs)}",
             fmt(med(lat), 2, " 秒"), fmt(med(tps), 1, " tok/s"), fmt(min(tps) if tps else None, 1, " tok/s"),
             ("○" if tps and min(tps) >= min_tps else "×") if tps else "―"])
     print("\nツール呼び出し（tool_bench_results.csv，BFCL）")
