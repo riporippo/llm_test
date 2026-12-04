@@ -105,6 +105,7 @@ def main():
         print("quiz- / research1- / research2- で始まる label の行がありません")
         compare_report(a.csv, a.md, a.min_tps)
         agent_report("agent_bench_results.csv", a.md, a.min_tps)
+        tool_report("tool_bench_results.csv", a.md, a.min_tps)
         return
     if a.md:
         print("| " + " | ".join(head) + " |")
@@ -121,6 +122,7 @@ def main():
     # 精度の項目ごとの内訳（どこで間違えたか）
     compare_report(a.csv, a.md, a.min_tps)
     agent_report("agent_bench_results.csv", a.md, a.min_tps)
+    tool_report("tool_bench_results.csv", a.md, a.min_tps)
     print("\n項目ごとの正答数" + ("（精度）" if not a.md else ""))
     for name, ph in by.items():
         items = collections.OrderedDict()
@@ -182,6 +184,47 @@ def compare_report(path, md, min_tps):
                       f"最初の出力まで 中央値 {fmt(med([float(r['prompt_ms']) / 1000 for r in ru]), 1, ' 秒')}")
     print("最初の出力まで：要求を送ってから最初のトークンが届くまで（入力処理と順番待ちを含む）．"
           "全体の生成量：同時に投げた1セットの生成トークン数の合計を，全員が終わるまでの時間で割った値")
+
+
+def tool_report(path, md, min_tps):
+    """tool_bench_results.csv（BFCL のツール呼び出し）をラベルごとにまとめる"""
+    import os
+    if not os.path.exists(path):
+        return
+    by = collections.OrderedDict()
+    with open(path, newline="", encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            by.setdefault(r["label"], collections.OrderedDict())[(r["category"], r["id"])] = r  # 測り直しは新しいほうで置き換え
+    cats = ["simple", "multiple", "parallel", "parallel_multiple", "irrelevance"]
+    head = ["label", "同時"] + cats + ["平均", "形式の誤り", "応答 中央値", "生成 中央値", "生成 最小", "速度の合否"]
+    rows = []
+    for label, d in by.items():
+        rs = list(d.values())
+        accs, cells = [], []
+        for c in cats:
+            rc = [r for r in rs if r["category"] == c]
+            if rc:
+                acc = 100 * sum(1 for r in rc if r["ok"] == "True") / len(rc)
+                accs.append(acc)
+                cells.append(f"{acc:.0f}%")
+            else:
+                cells.append("―")
+        fmt_err = sum(1 for r in rs if "形式の誤り" in r["error"] or "JSON" in r["error"])
+        lat = [float(r["latency_s"]) for r in rs if r["latency_s"]]
+        tps = [float(r["gen_tps"]) for r in rs if r["gen_tps"] and int(r["completion_tokens"] or 0) > 5]
+        rows.append([label, rs[0].get("parallel", "")] + cells + [
+            fmt(sum(accs) / len(accs), 1, "%") if accs else "―", f"{fmt_err}/{len(rs)}",
+            fmt(med(lat), 2, " 秒"), fmt(med(tps), 1, " tok/s"), fmt(min(tps) if tps else None, 1, " tok/s"),
+            ("○" if tps and min(tps) >= min_tps else "×") if tps else "―"])
+    print("\nツール呼び出し（tool_bench_results.csv，BFCL）")
+    if md:
+        print("| " + " | ".join(head) + " |")
+        print("|" + "---|" * len(head))
+        for r in rows:
+            print("| " + " | ".join(str(c) for c in r) + " |")
+    else:
+        for r in [head] + rows:
+            print("  ".join(f"{c:<28s}" if i == 0 else f"{str(c):>10s}" for i, c in enumerate(r)))
 
 
 def agent_report(path, md, min_tps):

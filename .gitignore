@@ -5,3 +5,6 @@
 
 # Python のキャッシュ
 __pycache__/
+
+# BFCL のデータ（tool_bench.py が初回に自動で取得する）
+bench/bfcl_data/

@@ -75,6 +75,21 @@ PHASES = {
         "script": "agent_bench.py",
         "bench": ["--runs", "2", "--parallel", "4"],
     },
+    # ツール呼び出し：BFCL の問題で，正確さと速度を測る（tool_bench.py）
+    "tool": {
+        "prefix": "tool-",
+        "server": ["-c", "16384", "-np", "1", "--jinja"],
+        "logs": None,
+        "script": "tool_bench.py",
+        "bench": ["--limit", "50"],
+    },
+    "tool4": {
+        "prefix": "tool4-",
+        "server": ["-c", "32768", "-np", "4", "--jinja"],
+        "logs": None,
+        "script": "tool_bench.py",
+        "bench": ["--limit", "50", "--parallel", "4"],
+    },
     "speed1": {
         "prefix": "research1-",
         "server": ["-c", "8192", "-np", "1"],
@@ -206,7 +221,8 @@ def main() -> None:
         if health(base) != "down":
             sys.exit(f"{base} で既に何かが動いています。先に止めてください（別の llama-server が残っていませんか）")
 
-    done = set() if a.force else (done_labels(a.csv) | done_labels("agent_bench_results.csv"))
+    done = set() if a.force else (done_labels(a.csv) | done_labels("agent_bench_results.csv")
+                                   | done_labels("tool_bench_results.csv"))
     stamp = dt.datetime.now().strftime("%Y%m%d-%H%M")
     summary_path = f"logs/run_all_{stamp}.csv"
     summary = []
@@ -217,7 +233,7 @@ def main() -> None:
     for n, (m, phase) in enumerate(plan, 1):
         ph = PHASES[phase]
         label = ph["prefix"] + m["name"]
-        logs = sorted(glob.glob(ph["logs"]))
+        logs = sorted(glob.glob(ph["logs"])) if ph.get("logs") else []
         extra = m.get("server_extra", {})
         server_cmd = ([server_bin, "-hf", m["hf"]] + drop_options(common, ph.get("drop_common", [])) + ph["server"]
                       + list(extra.get("all", [])) + list(extra.get(phase, []))
@@ -235,7 +251,7 @@ def main() -> None:
             print("  測定済みなので飛ばします（やり直すなら --force）")
             row["status"] = "skipped"
             continue
-        if not logs:
+        if ph.get("logs") and not logs:
             print(f"  ログが見つかりません: {ph['logs']}")
             row.update(status="no_logs")
             continue
