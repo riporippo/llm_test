@@ -346,6 +346,16 @@ def save_csv(path, rows):
 	fields = list(rows[0].keys())
 	old = []
 	if os.path.exists(path):
+		# git のマージで衝突の印（<<<<<<< など）が残っていると，CSV が壊れたまま書き足してしまうので止める
+		with open(path, encoding="utf-8") as f:
+			for no, line in enumerate(f, 1):
+				if line.startswith(("<<<<<<<", "=======", ">>>>>>>")):
+					print(f"{path} の {no} 行目に git の衝突の印があります．直してから実行してください（今回の結果は保存していません）")
+					backup = path + ".unsaved.json"
+					with open(backup, "w", encoding="utf-8") as bf:
+						json.dump(rows, bf, ensure_ascii=False)
+					print(f"今回の結果は {backup} に退避しました")
+					sys.exit(1)
 		with open(path, newline="", encoding="utf-8") as f:
 			reader = csv.DictReader(f)
 			old = list(reader)
