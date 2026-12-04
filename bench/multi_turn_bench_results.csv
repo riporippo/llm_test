@@ -1,0 +1,201 @@
+datetime,label,model,url,parallel,temperature,category,id,run,ok,fail_turn,error,turns,steps,tool_calls,bad_calls,wall_s,max_prompt_tokens,completion_tokens,gen_tps
+2026-12-04T15:15:31,mt-minicpm5-15b-a2.5b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_98,1,True,,,3,10,8,0,3.7,5283,245,139.97
+2026-12-04T15:15:34,mt-minicpm5-15b-a2.5b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_194,1,False,0,呼ぶべきターンで1回も呼ばなかった,6,1,0,0,2.66,3111,249,142.54
+2026-12-04T15:15:39,mt-minicpm5-15b-a2.5b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_107,1,True,,,5,11,6,0,4.72,3112,506,144.17
+2026-12-04T15:15:40,mt-minicpm5-15b-a2.5b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_10,1,False,1,呼ぶべきターンで1回も呼ばなかった,5,4,2,0,1.63,3003,92,144.12
+2026-12-04T15:15:41,mt-minicpm5-15b-a2.5b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_66,1,False,1,状態が模範解答と違う（VehicleControlAPI.fuelLevel）,4,4,2,0,1.13,3111,111,142.35
+2026-12-04T15:15:43,mt-minicpm5-15b-a2.5b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_130,1,False,0,"状態が模範解答と違う（TradingBot.orders,order_counter）",5,2,2,0,1.38,2387,169,142.79
+2026-12-04T15:15:46,mt-minicpm5-15b-a2.5b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_124,1,True,,,3,7,4,0,3.4,4710,327,138.72
+2026-12-04T15:15:48,mt-minicpm5-15b-a2.5b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_103,1,False,0,呼ぶべきターンで1回も呼ばなかった,5,1,0,0,1.48,3093,81,139.94
+2026-12-04T15:15:51,mt-minicpm5-15b-a2.5b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_77,1,False,1,状態が模範解答と違う（TwitterAPI.tweets）,3,5,4,0,3.09,4797,205,138.53
+2026-12-04T15:16:06,mt-minicpm5-15b-a2.5b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_122,1,False,0,呼ぶべきターンで1回も呼ばなかった,4,1,0,0,14.97,2240,2048,138.34
+2026-12-04T15:16:08,mt-minicpm5-15b-a2.5b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_91,1,True,,,2,6,4,0,2.69,4078,205,137.84
+2026-12-04T15:16:13,mt-minicpm5-15b-a2.5b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_149,1,True,,,5,13,8,0,4.35,4001,402,138.36
+2026-12-04T15:16:22,mt-minicpm5-15b-a2.5b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_55,1,True,,,5,16,11,0,8.87,5514,877,135.11
+2026-12-04T15:16:25,mt-minicpm5-15b-a2.5b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_129,1,False,0,呼ぶべきターンで1回も呼ばなかった,4,1,0,0,3.06,3379,346,135.49
+2026-12-04T15:16:29,mt-minicpm5-15b-a2.5b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_35,1,True,,,3,13,10,0,4.33,5426,382,136.53
+2026-12-04T15:16:30,mt-minicpm5-15b-a2.5b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_72,1,False,0,呼ぶべきターンで1回も呼ばなかった,5,1,0,0,0.53,3717,56,137.28
+2026-12-04T15:16:32,mt-minicpm5-15b-a2.5b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_185,1,False,0,"模範解答の実行結果が含まれない（{""budget_limit"": 2000.0}）",3,4,3,1,2.32,4272,158,136.36
+2026-12-04T15:16:37,mt-minicpm5-15b-a2.5b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_24,1,True,,,4,12,9,0,5.07,4821,424,135.58
+2026-12-04T15:16:41,mt-minicpm5-15b-a2.5b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_158,1,True,,,3,10,8,1,4.23,3937,489,136.55
+2026-12-04T15:16:42,mt-minicpm5-15b-a2.5b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_64,1,False,0,"状態が模範解答と違う（VehicleControlAPI.engine_state,brakePedalStatus）",2,2,2,0,0.9,2961,95,132.59
+2026-12-04T15:16:46,mt-minicpm5-15b-a2.5b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_136,1,True,,,4,10,6,0,3.71,4727,340,136.16
+2026-12-04T15:16:50,mt-minicpm5-15b-a2.5b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_154,1,True,,,5,10,6,0,4.17,4803,467,135.96
+2026-12-04T15:16:51,mt-minicpm5-15b-a2.5b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_37,1,False,0,"模範解答の実行結果が含まれない（{""count"": 1, ""type"": ""lines""}）",3,2,1,0,0.73,2902,70,138.36
+2026-12-04T15:16:52,mt-minicpm5-15b-a2.5b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_79,1,False,1,"状態が模範解答と違う（VehicleControlAPI.engine_state,remainingUnlockedDoors,doorStatus,brakePedalStatus）",3,4,2,0,1.27,3060,134,135.22
+2026-12-04T15:16:54,mt-minicpm5-15b-a2.5b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_25,1,False,2,"模範解答の実行結果が含まれない（{""current_working_directory"": ""Research2023""}）",4,7,4,0,1.7,3198,189,139.66
+2026-12-04T15:16:56,mt-minicpm5-15b-a2.5b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_18,1,False,0,呼ぶべきターンで1回も呼ばなかった,3,1,0,0,2.62,4475,219,132.55
+2026-12-04T15:16:59,mt-minicpm5-15b-a2.5b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_84,1,True,,,2,8,9,0,2.66,3476,278,135.0
+2026-12-04T15:17:01,mt-minicpm5-15b-a2.5b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_120,1,False,0,呼ぶべきターンで1回も呼ばなかった,3,1,0,0,1.57,2222,194,136.97
+2026-12-04T15:17:02,mt-minicpm5-15b-a2.5b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_143,1,False,1,"模範解答の実行結果が含まれない（{""id"": 12446, ""order_type"": ""Sell"", ""symbol"": ""GOOG"", ""price"": 2840.56, ""amount""）",4,6,4,0,1.8,3401,191,136.88
+2026-12-04T15:17:07,mt-minicpm5-15b-a2.5b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_175,1,True,,,2,8,6,0,4.25,5412,356,132.82
+2026-12-04T15:17:12,mt-minicpm5-15b-a2.5b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_90,1,True,,,4,16,12,0,5.57,5456,474,132.49
+2026-12-04T15:17:16,mt-minicpm5-15b-a2.5b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_111,1,True,,,4,11,7,0,4.09,3919,454,135.92
+2026-12-04T15:17:22,mt-minicpm5-15b-a2.5b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_80,1,True,,,5,14,11,0,5.88,5653,561,132.72
+2026-12-04T15:17:30,mt-minicpm5-15b-a2.5b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_156,1,True,,,5,14,9,0,7.84,5514,741,133.04
+2026-12-04T15:17:34,mt-minicpm5-15b-a2.5b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_163,1,True,,,2,8,7,0,4.07,3806,467,135.09
+2026-12-04T15:17:38,mt-minicpm5-15b-a2.5b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_52,1,True,,,4,12,9,0,4.26,5386,446,132.32
+2026-12-04T15:17:42,mt-minicpm5-15b-a2.5b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_141,1,True,,,5,12,7,0,4.12,4045,448,135.75
+2026-12-04T15:17:49,mt-minicpm5-15b-a2.5b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_190,1,True,,,5,12,8,0,6.2,5513,702,132.77
+2026-12-04T15:17:51,mt-minicpm5-15b-a2.5b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_113,1,True,,,2,7,6,0,2.82,3533,314,135.16
+2026-12-04T15:17:54,mt-minicpm5-15b-a2.5b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_133,1,True,,,2,6,4,0,2.34,3647,213,135.43
+2026-12-04T15:17:59,mt-minicpm5-15b-a2.5b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_195,1,True,,,4,12,9,1,4.95,5613,540,132.94
+2026-12-04T15:18:02,mt-minicpm5-15b-a2.5b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_15,1,False,2,"模範解答の実行結果が含まれない（{""last_lines"": ""Bob | 10 | 7""}）",5,6,3,0,3.35,5142,300,132.08
+2026-12-04T15:18:05,mt-minicpm5-15b-a2.5b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_140,1,True,,,4,9,5,0,3.2,4039,343,133.6
+2026-12-04T15:18:08,mt-minicpm5-15b-a2.5b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_3,1,False,1,状態が模範解答と違う（GorillaFileSystem.root）,2,4,3,0,3.09,3228,370,133.21
+2026-12-04T15:18:10,mt-minicpm5-15b-a2.5b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_23,1,True,,,3,6,4,0,1.97,4362,202,132.67
+2026-12-04T15:18:16,mt-minicpm5-15b-a2.5b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_102,1,True,,,5,11,7,0,5.75,4488,647,133.69
+2026-12-04T15:18:18,mt-minicpm5-15b-a2.5b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_0,1,False,1,呼ぶべきターンで1回も呼ばなかった,4,5,3,0,2.16,4656,118,134.35
+2026-12-04T15:18:21,mt-minicpm5-15b-a2.5b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_126,1,True,,,4,9,5,0,2.9,2895,304,135.69
+2026-12-04T15:18:23,mt-minicpm5-15b-a2.5b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_85,1,False,0,"模範解答の実行結果が含まれない（{""canDrive"": false}）",2,3,3,0,1.34,2988,140,133.6
+2026-12-04T15:18:25,mt-minicpm5-15b-a2.5b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_62,1,False,1,"状態が模範解答と違う（VehicleControlAPI.remainingUnlockedDoors,doorStatus）",4,7,6,0,2.17,4164,222,134.12
+2026-12-04T16:32:23,mt-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,1,0.0,base,multi_turn_base_98,1,True,,,3,10,12,0,29.8,7254,1091,51.53
+2026-12-04T16:32:41,mt-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,1,0.0,base,multi_turn_base_194,1,False,1,呼ぶべきターンで1回も呼ばなかった,6,5,3,0,17.95,4458,688,52.18
+2026-12-04T16:33:05,mt-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,1,0.0,base,multi_turn_base_107,1,True,,,5,12,7,0,23.54,3722,853,52.1
+2026-12-04T16:33:33,mt-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,1,0.0,base,multi_turn_base_10,1,False,1,状態が模範解答と違う（GorillaFileSystem.root）,5,13,11,0,27.66,4495,1028,52.35
+2026-12-04T16:33:51,mt-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,1,0.0,base,multi_turn_base_66,1,False,1,状態が模範解答と違う（VehicleControlAPI.destination）,4,6,6,0,18.91,4256,731,52.67
+2026-12-04T16:34:02,mt-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,1,0.0,base,multi_turn_base_130,1,False,0,"状態が模範解答と違う（TradingBot.orders,order_counter）",5,2,3,0,10.32,2933,384,52.4
+2026-12-04T16:34:20,mt-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,1,0.0,base,multi_turn_base_124,1,True,,,3,7,6,0,17.82,6042,651,51.82
+2026-12-04T16:34:48,mt-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,1,0.0,base,multi_turn_base_103,1,True,,,5,13,9,0,27.94,5120,1020,51.97
+2026-12-04T16:35:06,mt-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,1,0.0,base,multi_turn_base_77,1,True,,,3,8,6,0,18.33,6193,576,52.04
+2026-12-04T16:35:14,mt-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,1,0.0,base,multi_turn_base_122,1,False,0,"状態が模範解答と違う（TradingBot.orders,order_counter）",4,2,2,0,8.62,2825,275,52.72
+2026-12-04T16:35:29,mt-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,1,0.0,base,multi_turn_base_91,1,True,,,2,5,5,0,14.28,5057,450,51.37
+2026-12-04T16:35:53,mt-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,1,0.0,base,multi_turn_base_149,1,True,,,5,12,8,0,23.89,5008,828,51.98
+2026-12-04T16:36:23,mt-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,1,0.0,base,multi_turn_base_55,1,True,,,5,16,11,0,30.02,6361,1039,51.7
+2026-12-04T16:36:49,mt-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,1,0.0,base,multi_turn_base_129,1,False,3,呼ぶべきターンで1回も呼ばなかった,4,10,8,0,26.83,5158,1004,51.92
+2026-12-04T16:37:25,mt-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,1,0.0,base,multi_turn_base_35,1,True,,,3,17,15,0,35.13,7243,1276,51.56
+2026-12-04T16:37:53,mt-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,1,0.0,base,multi_turn_base_72,1,False,3,"模範解答の実行結果が含まれない（{""login_status"": true, ""message"": ""User 'USR005' logged in successfully.""}）",5,15,11,0,27.92,5837,983,52.17
+2026-12-04T16:38:06,mt-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,1,0.0,base,multi_turn_base_185,1,False,0,"模範解答の実行結果が含まれない（{""budget_limit"": 2000.0}）",3,4,3,0,13.49,5338,413,51.68
+2026-12-04T16:38:39,mt-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,1,0.0,base,multi_turn_base_24,1,True,,,4,14,13,0,33.25,6346,1250,51.85
+2026-12-04T16:38:45,mt-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,1,0.0,base,multi_turn_base_158,1,False,0,呼ぶべきターンで1回も呼ばなかった,3,1,0,0,5.74,3777,127,52.35
+2026-12-04T16:39:05,mt-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,1,0.0,base,multi_turn_base_64,1,True,,,2,10,8,0,19.63,4244,679,51.77
+2026-12-04T16:39:27,mt-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,1,0.0,base,multi_turn_base_136,1,True,,,4,10,7,0,22.31,5967,738,51.55
+2026-12-04T16:39:40,mt-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,1,0.0,base,multi_turn_base_154,1,False,1,"模範解答の実行結果が含まれない（{""travel_cost_list"": [180.0]}）",5,4,2,0,13.33,5312,420,52.16
+2026-12-04T16:40:08,mt-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,1,0.0,base,multi_turn_base_37,1,True,,,3,12,9,0,27.63,4692,1058,52.19
+2026-12-04T16:40:21,mt-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,1,0.0,base,multi_turn_base_79,1,False,1,"状態が模範解答と違う（VehicleControlAPI.engine_state,remainingUnlockedDoors,doorStatus,brakePedalStatus）",3,4,2,0,13.05,3660,440,52.09
+2026-12-04T16:40:51,mt-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,1,0.0,base,multi_turn_base_25,1,True,,,4,16,12,0,29.97,4841,1262,52.11
+2026-12-04T16:41:13,mt-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,1,0.0,base,multi_turn_base_18,1,False,1,"模範解答の実行結果が含まれない（{""sorted_content"": ""Summary of monthly activities and achievements.""}）",3,8,10,0,22.11,6324,760,51.55
+2026-12-04T16:41:37,mt-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,1,0.0,base,multi_turn_base_84,1,True,,,2,10,12,0,24.16,4670,1058,52.53
+2026-12-04T16:41:56,mt-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,1,0.0,base,multi_turn_base_120,1,True,,,3,9,7,0,18.89,3435,681,51.72
+2026-12-04T16:42:28,mt-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,1,0.0,base,multi_turn_base_143,1,False,3,"状態が模範解答と違う（MessageAPI.generated_ids,inbox,message_count,current_user）",4,12,9,0,32.29,5130,1275,52.04
+2026-12-04T16:42:45,mt-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,1,0.0,base,multi_turn_base_175,1,False,0,"状態が模範解答と違う（TravelAPI.credit_card_list,booking_record）",2,5,6,1,16.77,6396,532,51.29
+2026-12-04T16:43:34,mt-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,1,0.0,base,multi_turn_base_90,1,True,,,4,18,15,0,48.86,7863,1954,51.48
+2026-12-04T16:43:52,mt-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,1,0.0,base,multi_turn_base_111,1,True,,,4,11,7,0,18.4,4802,704,51.52
+2026-12-04T16:44:23,mt-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,1,0.0,base,multi_turn_base_80,1,True,,,5,14,11,0,30.64,7169,1063,51.69
+2026-12-04T16:44:42,mt-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,1,0.0,base,multi_turn_base_156,1,False,2,呼ぶべきターンで1回も呼ばなかった,5,6,4,0,19.25,6056,657,52.02
+2026-12-04T16:45:03,mt-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,1,0.0,base,multi_turn_base_163,1,True,,,2,5,4,0,20.26,4733,798,52.12
+2026-12-04T16:45:21,mt-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,1,0.0,base,multi_turn_base_52,1,False,0,状態が模範解答と違う（VehicleControlAPI.brakePedalStatus）,4,6,8,0,18.79,6151,642,52.08
+2026-12-04T16:45:48,mt-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,1,0.0,base,multi_turn_base_141,1,True,,,5,14,10,0,26.81,5222,937,51.82
+2026-12-04T16:45:55,mt-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,1,0.0,base,multi_turn_base_190,1,False,0,"状態が模範解答と違う（TravelAPI.credit_card_list,booking_record）",5,2,3,0,6.59,5468,290,51.95
+2026-12-04T16:46:04,mt-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,1,0.0,base,multi_turn_base_113,1,True,,,2,6,5,0,9.4,4210,341,52.56
+2026-12-04T16:46:18,mt-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,1,0.0,base,multi_turn_base_133,1,False,0,"模範解答の実行結果が含まれない（{""watchlist"": [""NVDA"", ""AAPL""]}）",2,4,5,0,13.39,4463,449,51.95
+2026-12-04T16:46:45,mt-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,1,0.0,base,multi_turn_base_195,1,False,2,"状態が模範解答と違う（TwitterAPI.tweets,tweet_counter）",4,8,6,0,27.18,6861,994,51.36
+2026-12-04T16:47:25,mt-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,1,0.0,base,multi_turn_base_15,1,True,,,5,13,11,0,39.91,7565,1559,51.52
+2026-12-04T16:47:42,mt-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,1,0.0,base,multi_turn_base_140,1,False,2,状態が模範解答と違う（TicketAPI.ticket_queue）,4,9,7,0,16.86,5088,667,51.7
+2026-12-04T16:48:01,mt-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,1,0.0,base,multi_turn_base_3,1,True,,,2,12,11,0,19.37,4164,640,52.72
+2026-12-04T16:48:25,mt-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,1,0.0,base,multi_turn_base_23,1,True,,,3,12,10,0,23.78,5759,822,52.3
+2026-12-04T16:48:48,mt-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,1,0.0,base,multi_turn_base_102,1,True,,,5,12,8,0,23.45,5341,794,51.78
+2026-12-04T16:49:28,mt-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,1,0.0,base,multi_turn_base_0,1,True,,,4,23,20,0,40.13,7123,1446,51.48
+2026-12-04T16:49:45,mt-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,1,0.0,base,multi_turn_base_126,1,True,,,4,10,6,0,16.81,3564,537,51.99
+2026-12-04T16:49:55,mt-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,1,0.0,base,multi_turn_base_85,1,False,0,"模範解答の実行結果が含まれない（{""canDrive"": false}）",2,3,3,0,10.23,3593,343,52.87
+2026-12-04T16:50:22,mt-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,1,0.0,base,multi_turn_base_62,1,True,,,4,14,12,0,26.28,5803,893,51.58
+2026-12-04T17:01:41,mt4-indep-minicpm5-15b-a2b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_194,1,False,0,呼ぶべきターンで1回も呼ばなかった,6,1,0,0,3.61,3111,245,89.28
+2026-12-04T17:01:41,mt4-indep-minicpm5-15b-a2b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_98,1,True,,,3,10,8,0,4.04,5279,235,98.88
+2026-12-04T17:01:42,mt4-indep-minicpm5-15b-a2b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_10,1,False,1,呼ぶべきターンで1回も呼ばなかった,5,4,2,0,1.27,3003,98,103.45
+2026-12-04T17:01:44,mt4-indep-minicpm5-15b-a2b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_66,1,False,1,状態が模範解答と違う（VehicleControlAPI.fuelLevel）,4,4,2,0,1.55,3111,114,98.27
+2026-12-04T17:01:45,mt4-indep-minicpm5-15b-a2b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_130,1,False,0,"状態が模範解答と違う（TradingBot.orders,order_counter）",5,2,2,0,1.47,2348,130,100.61
+2026-12-04T17:01:48,mt4-indep-minicpm5-15b-a2b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_107,1,True,,,5,12,7,0,7.41,3175,574,88.24
+2026-12-04T17:01:48,mt4-indep-minicpm5-15b-a2b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_124,1,False,0,呼ぶべきターンで1回も呼ばなかった,3,1,0,0,3.01,4118,228,96.72
+2026-12-04T17:01:50,mt4-indep-minicpm5-15b-a2b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_103,1,False,0,呼ぶべきターンで1回も呼ばなかった,5,1,0,0,1.74,3093,79,48.24
+2026-12-04T17:01:50,mt4-indep-minicpm5-15b-a2b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_77,1,False,0,呼ぶべきターンで1回も呼ばなかった,3,1,0,0,1.42,4462,51,104.08
+2026-12-04T17:01:51,mt4-indep-minicpm5-15b-a2b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_122,1,False,0,呼ぶべきターンで1回も呼ばなかった,4,1,0,0,1.31,2240,105,91.6
+2026-12-04T17:01:53,mt4-indep-minicpm5-15b-a2b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_91,1,True,,,2,6,4,0,2.76,4081,208,95.54
+2026-12-04T17:01:56,mt4-indep-minicpm5-15b-a2b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_149,1,True,,,5,13,8,0,5.31,4012,413,98.86
+2026-12-04T17:01:59,mt4-indep-minicpm5-15b-a2b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_129,1,False,0,呼ぶべきターンで1回も呼ばなかった,4,1,0,0,3.04,3379,270,92.48
+2026-12-04T17:02:03,mt4-indep-minicpm5-15b-a2b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_55,1,True,,,5,16,11,0,10.77,5511,874,95.03
+2026-12-04T17:02:04,mt4-indep-minicpm5-15b-a2b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_72,1,False,0,呼ぶべきターンで1回も呼ばなかった,5,1,0,0,0.71,3717,56,98.79
+2026-12-04T17:02:05,mt4-indep-minicpm5-15b-a2b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_35,1,True,,,3,13,10,0,5.45,5419,404,94.36
+2026-12-04T17:02:06,mt4-indep-minicpm5-15b-a2b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_185,1,False,0,"模範解答の実行結果が含まれない（['RMS', 'SBK', 'MPC', 'SVP', 'SHD', 'CDG', 'LHR', 'SSV', 'OKD', 'WLB', 'PEK', 'H）",3,2,1,1,1.79,4081,141,93.55
+2026-12-04T17:02:10,mt4-indep-minicpm5-15b-a2b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_24,1,True,,,4,12,9,0,5.59,4836,439,99.11
+2026-12-04T17:02:12,mt4-indep-minicpm5-15b-a2b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_64,1,False,0,"状態が模範解答と違う（VehicleControlAPI.engine_state,brakePedalStatus）",2,2,2,0,1.2,2961,96,100.32
+2026-12-04T17:02:12,mt4-indep-minicpm5-15b-a2b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_158,1,True,,,3,10,8,1,6.29,3946,498,93.43
+2026-12-04T17:02:16,mt4-indep-minicpm5-15b-a2b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_136,1,True,,,4,10,6,0,4.29,4718,327,95.29
+2026-12-04T17:02:17,mt4-indep-minicpm5-15b-a2b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_37,1,False,0,"模範解答の実行結果が含まれない（{""count"": 1, ""type"": ""lines""}）",3,2,1,0,0.9,2902,69,104.29
+2026-12-04T17:02:18,mt4-indep-minicpm5-15b-a2b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_154,1,True,,,5,11,6,0,5.96,4803,455,94.33
+2026-12-04T17:02:19,mt4-indep-minicpm5-15b-a2b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_79,1,False,1,"状態が模範解答と違う（VehicleControlAPI.engine_state,remainingUnlockedDoors,doorStatus,brakePedalStatus）",3,4,2,0,1.87,3061,135,86.58
+2026-12-04T17:02:21,mt4-indep-minicpm5-15b-a2b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_25,1,False,2,"模範解答の実行結果が含まれない（{""current_working_directory"": ""Research2023""}）",4,7,4,0,2.72,3198,214,99.32
+2026-12-04T17:02:22,mt4-indep-minicpm5-15b-a2b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_18,1,False,0,呼ぶべきターンで1回も呼ばなかった,3,1,0,0,2.76,4475,247,93.17
+2026-12-04T17:02:24,mt4-indep-minicpm5-15b-a2b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_120,1,False,0,呼ぶべきターンで1回も呼ばなかった,3,1,0,0,2.81,2222,250,92.11
+2026-12-04T17:02:25,mt4-indep-minicpm5-15b-a2b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_84,1,True,,,2,8,9,0,3.99,3508,319,98.17
+2026-12-04T17:02:28,mt4-indep-minicpm5-15b-a2b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_143,1,False,1,"模範解答の実行結果が含まれない（{""id"": 12446, ""order_type"": ""Sell"", ""symbol"": ""GOOG"", ""price"": 2840.56, ""amount""）",4,6,4,0,3.43,3401,191,64.7
+2026-12-04T17:02:31,mt4-indep-minicpm5-15b-a2b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_90,1,False,0,状態が模範解答と違う（VehicleControlAPI.fuelLevel）,4,8,7,0,3.36,4871,171,96.17
+2026-12-04T17:02:31,mt4-indep-minicpm5-15b-a2b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_175,1,True,,,2,8,6,0,6.57,5412,356,73.84
+2026-12-04T17:02:33,mt4-indep-minicpm5-15b-a2b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_80,1,False,0,呼ぶべきターンで1回も呼ばなかった,5,1,0,0,1.32,4694,55,92.82
+2026-12-04T17:02:38,mt4-indep-minicpm5-15b-a2b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_111,1,True,,,4,11,7,0,6.54,3932,467,83.74
+2026-12-04T17:02:42,mt4-indep-minicpm5-15b-a2b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_156,1,True,,,5,14,9,0,9.24,5511,739,94.54
+2026-12-04T17:02:43,mt4-indep-minicpm5-15b-a2b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_163,1,True,,,2,8,7,0,5.66,3805,461,92.35
+2026-12-04T17:02:48,mt4-indep-minicpm5-15b-a2b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_52,1,False,3,呼ぶべきターンで1回も呼ばなかった,4,11,8,0,5.94,5330,448,93.62
+2026-12-04T17:02:49,mt4-indep-minicpm5-15b-a2b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_141,1,True,,,5,12,7,0,6.14,4056,471,94.22
+2026-12-04T17:02:53,mt4-indep-minicpm5-15b-a2b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_113,1,True,,,2,7,6,0,3.79,3535,311,96.87
+2026-12-04T17:02:56,mt4-indep-minicpm5-15b-a2b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_133,1,True,,,2,6,4,0,2.58,3636,200,95.49
+2026-12-04T17:02:56,mt4-indep-minicpm5-15b-a2b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_190,1,True,,,5,12,8,0,8.62,5506,684,94.23
+2026-12-04T17:03:00,mt4-indep-minicpm5-15b-a2b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_15,1,False,2,"模範解答の実行結果が含まれない（{""last_lines"": ""Bob | 10 | 7""}）",5,6,3,0,3.56,5142,285,97.2
+2026-12-04T17:03:03,mt4-indep-minicpm5-15b-a2b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_195,1,True,,,4,12,9,1,7.1,5613,540,93.29
+2026-12-04T17:03:05,mt4-indep-minicpm5-15b-a2b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_140,1,True,,,4,9,5,0,4.63,4033,344,94.33
+2026-12-04T17:03:06,mt4-indep-minicpm5-15b-a2b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_3,1,True,,,2,7,6,0,3.5,3356,273,96.04
+2026-12-04T17:03:07,mt4-indep-minicpm5-15b-a2b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_23,1,True,,,3,6,4,0,2.69,4362,202,93.57
+2026-12-04T17:03:10,mt4-indep-minicpm5-15b-a2b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_0,1,False,1,呼ぶべきターンで1回も呼ばなかった,4,5,3,0,2.47,4656,118,100.09
+2026-12-04T17:03:14,mt4-indep-minicpm5-15b-a2b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_126,1,True,,,4,9,5,0,3.94,2896,305,97.73
+2026-12-04T17:03:15,mt4-indep-minicpm5-15b-a2b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_85,1,False,0,"模範解答の実行結果が含まれない（{""canDrive"": false}）",2,3,3,0,1.57,2988,126,95.82
+2026-12-04T17:03:16,mt4-indep-minicpm5-15b-a2b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_102,1,True,,,5,12,7,0,9.9,4559,719,81.53
+2026-12-04T17:03:18,mt4-indep-minicpm5-15b-a2b,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_62,1,False,1,"状態が模範解答と違う（VehicleControlAPI.remainingUnlockedDoors,doorStatus）",4,7,6,0,2.42,4164,223,119.74
+2026-12-04T17:02:18,mt4-indep-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,2,0.0,base,multi_turn_base_194,1,False,1,呼ぶべきターンで1回も呼ばなかった,6,5,3,0,28.37,4379,627,33.16
+2026-12-04T17:02:42,mt4-indep-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,2,0.0,base,multi_turn_base_98,1,True,,,3,10,12,0,52.36,7398,1233,31.28
+2026-12-04T17:02:57,mt4-indep-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,2,0.0,base,multi_turn_base_107,1,True,,,5,12,7,0,39.14,3777,912,29.96
+2026-12-04T17:03:16,mt4-indep-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,2,0.0,base,multi_turn_base_10,1,False,1,状態が模範解答と違う（GorillaFileSystem.root）,5,12,10,0,34.78,4263,808,30.41
+2026-12-04T17:03:27,mt4-indep-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,2,0.0,base,multi_turn_base_66,1,False,1,"状態が模範解答と違う（VehicleControlAPI.fuelLevel,destination）",4,6,7,0,30.58,4392,771,31.03
+2026-12-04T17:03:37,mt4-indep-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,2,0.0,base,multi_turn_base_130,1,False,0,"状態が模範解答と違う（TradingBot.orders,order_counter）",5,2,3,0,20.34,2960,447,26.3
+2026-12-04T17:03:59,mt4-indep-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,2,0.0,base,multi_turn_base_124,1,True,,,3,7,6,0,31.47,6069,672,28.06
+2026-12-04T17:04:22,mt4-indep-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,2,0.0,base,multi_turn_base_77,1,False,1,状態が模範解答と違う（TwitterAPI.tweets）,3,6,5,0,23.1,6104,527,32.87
+2026-12-04T17:04:26,mt4-indep-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,2,0.0,base,multi_turn_base_103,1,True,,,5,15,11,0,48.93,5348,1129,29.28
+2026-12-04T17:04:40,mt4-indep-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,2,0.0,base,multi_turn_base_122,1,False,0,"状態が模範解答と違う（TradingBot.orders,order_counter）",4,2,2,0,17.94,2825,438,31.67
+2026-12-04T17:04:47,mt4-indep-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,2,0.0,base,multi_turn_base_91,1,True,,,2,6,5,0,21.23,5094,486,33.66
+2026-12-04T17:05:20,mt4-indep-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,2,0.0,base,multi_turn_base_149,1,True,,,5,13,9,0,39.65,5109,910,28.22
+2026-12-04T17:05:34,mt4-indep-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,2,0.0,base,multi_turn_base_55,1,True,,,5,16,11,0,47.4,6346,1024,29.18
+2026-12-04T17:05:59,mt4-indep-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,2,0.0,base,multi_turn_base_129,1,True,,,4,10,7,0,39.82,5217,810,25.44
+2026-12-04T17:06:30,mt4-indep-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,2,0.0,base,multi_turn_base_35,1,True,,,3,17,15,0,55.94,7151,1266,29.08
+2026-12-04T17:06:43,mt4-indep-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,2,0.0,base,multi_turn_base_72,1,False,3,"模範解答の実行結果が含まれない（{""login_status"": true, ""message"": ""User 'USR005' logged in successfully.""}）",5,15,11,0,44.09,5850,994,29.4
+2026-12-04T17:06:55,mt4-indep-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,2,0.0,base,multi_turn_base_185,1,False,0,"模範解答の実行結果が含まれない（{""budget_limit"": 2000.0}）",3,4,3,0,25.23,5377,509,26.36
+2026-12-04T17:07:03,mt4-indep-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,2,0.0,base,multi_turn_base_158,1,False,0,呼ぶべきターンで1回も呼ばなかった,3,1,0,0,7.71,3777,137,33.61
+2026-12-04T17:07:29,mt4-indep-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,2,0.0,base,multi_turn_base_64,1,True,,,2,10,8,0,26.03,4200,593,32.27
+2026-12-04T17:07:41,mt4-indep-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,2,0.0,base,multi_turn_base_24,1,True,,,4,14,13,0,57.76,6313,1203,25.36
+2026-12-04T17:08:00,mt4-indep-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,2,0.0,base,multi_turn_base_154,1,False,1,"模範解答の実行結果が含まれない（{""travel_cost_list"": [180.0]}）",5,4,2,0,19.2,5325,432,32.57
+2026-12-04T17:08:15,mt4-indep-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,2,0.0,base,multi_turn_base_136,1,True,,,4,11,8,0,45.3,6186,941,26.25
+2026-12-04T17:08:30,mt4-indep-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,2,0.0,base,multi_turn_base_79,1,False,1,"状態が模範解答と違う（VehicleControlAPI.engine_state,remainingUnlockedDoors,doorStatus,brakePedalStatus）",3,4,2,0,15.0,3691,360,35.25
+2026-12-04T17:08:46,mt4-indep-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,2,0.0,base,multi_turn_base_37,1,True,,,3,11,8,0,45.91,4639,1031,27.03
+2026-12-04T17:08:58,mt4-indep-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,2,0.0,base,multi_turn_base_25,1,False,2,"模範解答の実行結果が含まれない（{""current_working_directory"": ""Research2023""}）",4,9,6,0,28.42,3968,583,27.47
+2026-12-04T17:09:27,mt4-indep-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,2,0.0,base,multi_turn_base_84,1,True,,,2,9,10,0,28.79,4396,689,31.66
+2026-12-04T17:09:52,mt4-indep-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,2,0.0,base,multi_turn_base_120,1,True,,,3,9,7,0,25.17,3475,608,33.64
+2026-12-04T17:09:57,mt4-indep-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,2,0.0,base,multi_turn_base_18,1,False,2,状態が模範解答と違う（TwitterAPI.tweets）,3,21,23,0,70.58,7547,1573,27.76
+2026-12-04T17:10:23,mt4-indep-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,2,0.0,base,multi_turn_base_175,1,False,0,"状態が模範解答と違う（TravelAPI.credit_card_list,booking_record）",2,5,6,0,25.89,6447,585,30.77
+2026-12-04T17:10:53,mt4-indep-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,2,0.0,base,multi_turn_base_143,1,False,3,"状態が模範解答と違う（MessageAPI.generated_ids,inbox,message_count,current_user）",4,14,11,0,60.92,5350,1450,28.28
+2026-12-04T17:11:21,mt4-indep-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,2,0.0,base,multi_turn_base_111,1,True,,,4,11,7,0,27.91,4846,773,35.29
+2026-12-04T17:11:38,mt4-indep-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,2,0.0,base,multi_turn_base_90,1,True,,,4,17,15,0,75.43,7822,1913,30.18
+2026-12-04T17:11:55,mt4-indep-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,2,0.0,base,multi_turn_base_156,1,False,0,"状態が模範解答と違う（TravelAPI.credit_card_list,booking_record）",5,3,3,0,17.06,5512,369,32.03
+2026-12-04T17:12:11,mt4-indep-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,2,0.0,base,multi_turn_base_80,1,True,,,5,14,11,0,50.19,7145,1037,27.11
+2026-12-04T17:12:28,mt4-indep-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,2,0.0,base,multi_turn_base_52,1,False,0,"状態が模範解答と違う（VehicleControlAPI.engine_state,brakePedalStatus）",4,2,3,0,16.96,5636,382,33.04
+2026-12-04T17:12:32,mt4-indep-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,2,0.0,base,multi_turn_base_163,1,True,,,2,6,6,0,36.74,4807,762,24.8
+2026-12-04T17:13:14,mt4-indep-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,2,0.0,base,multi_turn_base_141,1,False,4,状態が模範解答と違う（MessageAPI.inbox）,5,13,9,0,45.83,5261,1066,29.46
+2026-12-04T17:13:27,mt4-indep-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,2,0.0,base,multi_turn_base_113,1,True,,,2,6,5,0,13.56,4213,373,35.04
+2026-12-04T17:13:43,mt4-indep-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,2,0.0,base,multi_turn_base_190,1,False,4,状態が模範解答と違う（TicketAPI.ticket_queue）,5,15,11,0,71.1,7773,1803,30.23
+2026-12-04T17:13:50,mt4-indep-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,2,0.0,base,multi_turn_base_133,1,False,0,"模範解答の実行結果が含まれない（{""watchlist"": [""NVDA"", ""AAPL""]}）",2,4,5,0,23.15,4478,441,24.5
+2026-12-04T17:14:25,mt4-indep-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,2,0.0,base,multi_turn_base_195,1,False,2,呼ぶべきターンで1回も呼ばなかった,4,7,5,0,41.69,6601,922,27.86
+2026-12-04T17:14:36,mt4-indep-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,2,0.0,base,multi_turn_base_15,1,True,,,5,13,11,0,45.76,7140,1136,32.78
+2026-12-04T17:14:56,mt4-indep-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,2,0.0,base,multi_turn_base_140,1,False,2,状態が模範解答と違う（TicketAPI.ticket_queue）,4,9,7,0,30.72,5182,755,28.85
+2026-12-04T17:15:07,mt4-indep-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,2,0.0,base,multi_turn_base_3,1,True,,,2,11,10,0,30.7,4167,644,27.98
+2026-12-04T17:15:32,mt4-indep-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,2,0.0,base,multi_turn_base_23,1,True,,,3,12,10,0,36.04,5752,818,30.1
+2026-12-04T17:15:45,mt4-indep-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,2,0.0,base,multi_turn_base_102,1,False,4,状態が模範解答と違う（TicketAPI.ticket_queue）,5,13,9,0,38.26,5419,852,27.01
+2026-12-04T17:16:10,mt4-indep-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,2,0.0,base,multi_turn_base_126,1,True,,,4,9,6,0,25.05,3611,584,32.77
+2026-12-04T17:16:21,mt4-indep-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,2,0.0,base,multi_turn_base_85,1,False,0,"模範解答の実行結果が含まれない（{""canDrive"": false}）",2,3,3,0,10.91,3578,241,35.63
+2026-12-04T17:16:43,mt4-indep-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,2,0.0,base,multi_turn_base_62,1,False,0,状態が模範解答と違う（MessageAPI.inbox）,4,4,5,0,21.63,5058,528,33.29
+2026-12-04T17:16:51,mt4-indep-inkling2-mini,/home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf,http://172.18.1.57:8081,2,0.0,base,multi_turn_base_0,1,True,,,4,25,22,0,79.64,7556,1956,31.63
