@@ -50,10 +50,11 @@ def main():
               f"{'gen_tps':>7} {'wall':>6} {'run1_extra':>10} {'cache_n':>7}")
         xs, ys = [], []
         for lines, rs in sorted(sizes.items()):
-            rs.sort(key=lambda r: int(r["run"]))
+            # 同じ label で複数回実行した場合も、run=1 の行同士・run>=2 の行同士で比べる
             med = lambda c: st.median(float(r[c]) for r in rs)
-            later = [float(r["wall_s"]) for r in rs[1:]] or [float(rs[0]["wall_s"])]
-            extra = float(rs[0]["wall_s"]) - st.median(later)
+            first = [float(r["wall_s"]) for r in rs if int(r["run"]) == 1]
+            later = [float(r["wall_s"]) for r in rs if int(r["run"]) > 1]
+            extra = (st.median(first) - st.median(later)) if first and later else 0.0
             cache = max(int(r["cache_n"]) for r in rs)
             pn = int(rs[0]["prompt_n"])
             print(f"{lines:>5} {pn:>8} {med('prompt_tps'):>10.1f} {med('prompt_ms'):>9.0f} "
