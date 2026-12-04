@@ -55,6 +55,9 @@ from audit_bench import save_csv  # noqa: E402  CSV の書き方（衝突の印�
 
 BFCL_URL = "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard/resolve/main"
 CATEGORIES = ["simple", "multiple", "parallel", "parallel_multiple", "irrelevance"]
+# 本文に呼び出しを書いたように見えるもの（JSON の "name"，<tool_call> タグ，f(x=...) の形）．
+# これに当たらない本文は「呼ばずに自分で答えた」として，形式の誤りと分ける
+FORMAT_PAT = re.compile(r'"name"\s*:|<tool_call>|<function|\b[a-zA-Z_][\w.]*\(\s*[a-zA-Z_]\w*\s*=')
 
 
 # ---------------------------------------------------------------- データ
@@ -304,8 +307,11 @@ def main():
             ok, why = score(p, res["calls"])
             if res["parse_error"]:
                 ok, why = False, res["parse_error"]
-            elif not res["calls"] and p["category"] != "irrelevance" and re.search(r"\{|\(", res["content"]):
-                why = "tool_calls を使わず本文に書いた（形式の誤り）"
+            elif not res["calls"] and p["category"] != "irrelevance":
+                if FORMAT_PAT.search(res["content"]):
+                    why = "tool_calls を使わず本文に書いた（形式の誤り）"
+                elif res["content"].strip():
+                    why = "関数を呼ばず本文で答えた"
             row.update(ok=ok, error=why, n_calls=len(res["calls"]), latency_s=round(res["latency"], 3),
                        prompt_tokens=res["prompt_tokens"], completion_tokens=res["completion_tokens"],
                        gen_tps=round(res["gen_tps"], 2), finish_reason=res["finish_reason"],
@@ -342,7 +348,8 @@ def main():
         print(f"  {c:18s} {100 * acc:5.1f}%（{len(rs)} 問）" + (f"  誤り: {top}" if top else ""))
     print(f"  {'平均':18s} {100 * statistics.mean(accs):5.1f}%（カテゴリの単純平均．BFCL の非 live 全体の算出に近い）")
     fmt_err = sum(1 for r in rows if "形式の誤り" in r["error"] or "JSON" in r["error"])
-    print(f"  形式の誤り（本文に書いた・引数が JSON でない）: {fmt_err} 問")
+    self_ans = sum(1 for r in rows if "本文で答えた" in r["error"])
+    print(f"  形式の誤り（呼び出しを本文に書いた・引数が JSON でない）: {fmt_err} 問，関数を呼ばず本文で答えた: {self_ans} 問")
 
     lat = [r["latency_s"] for r in rows if r["latency_s"] != ""]
     tps = [r["gen_tps"] for r in rows if r["gen_tps"] not in ("", 0) and r["completion_tokens"] and r["completion_tokens"] > 5]
