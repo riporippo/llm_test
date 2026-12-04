@@ -8,3 +8,7 @@ __pycache__/
 
 # BFCL のデータ（tool_bench.py が初回に自動で取得する）
 bench/bfcl_data/
+
+# CSV の書き込みのロックと一時ファイル（audit_bench.save_csv）
+*.csv.lock
+*.csv.tmp

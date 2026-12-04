@@ -342,7 +342,15 @@ def check_answer(content, answer):
 
 
 def save_csv(path, rows):
-	"""CSV に追記する。列が増えた場合は、既存の行も新しい列に合わせて書き直す"""
+	"""CSV に追記する。列が増えた場合は、既存の行も新しい列に合わせて書き直す。
+	複数の測定が同時に同じ CSV に書いても壊れないよう，ロックを取ってから読み書きし，一時ファイル経由で置き換える"""
+	import fcntl
+	with open(path + ".lock", "w") as lock:
+		fcntl.flock(lock, fcntl.LOCK_EX)
+		_save_csv_locked(path, rows)
+
+
+def _save_csv_locked(path, rows):
 	fields = list(rows[0].keys())
 	old = []
 	if os.path.exists(path):
@@ -362,11 +370,12 @@ def save_csv(path, rows):
 			for name in reader.fieldnames or []:
 				if name not in fields:
 					fields.append(name)
-	with open(path, "w", newline="", encoding="utf-8") as f:
+	tmp = path + ".tmp"
+	with open(tmp, "w", newline="", encoding="utf-8") as f:
 		w = csv.DictWriter(f, fieldnames=fields, restval="")
 		w.writeheader()
 		w.writerows(old + rows)
-
+	os.replace(tmp, path)
 
 def main():
 	global BASE_URL, MAX_TOKENS, TEMPERATURE, THINK, REASONING_EFFORT, CLIENT_TIMING

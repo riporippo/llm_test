@@ -1,0 +1,91 @@
+{
+  "note": "残りの検証（2026-12-04 時点）。run_rest.py が上から順に実行する。Worker は Inkling 2 Mini（UD-Q4_K_M）のサーバーを立てたままにしておく。groups の中の jobs は同時に、groups は順に実行する",
+  "head_url": "http://127.0.0.1:8080",
+  "worker_url": "http://172.18.1.57:8081",
+  "worker_model_hint": "inkling",
+  "stages": [
+    {
+      "name": "inkling-head",
+      "note": "Inkling 2 Mini を 11.7GB に縮めて Head にも載せる（両方のサーバーを同じモデルにできるか）。Worker では推論の暴走への対策（推論の深さ none / minimal）を同時に測る",
+      "head_server": ["-hf", "unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS", "--no-mmproj", "-ngl", "99", "--device", "CUDA0",
+                      "-c", "65536", "-np", "2", "--jinja"],
+      "groups": [
+        [
+          {"label": "quiz-inkling2-mini-iq3", "target": "head", "script": "audit_bench.py", "logs": "quiz_set/*/audit.log",
+           "args": ["--quiz", "--runs", "1", "--max-tokens", "16384", "--reasoning-effort", "low"]},
+          {"label": "quiz-inkling2-mini-none", "target": "worker", "script": "audit_bench.py", "logs": "quiz_set/*/audit.log",
+           "args": ["--quiz", "--runs", "1", "--max-tokens", "16384", "--reasoning-effort", "none"]}
+        ],
+        [
+          {"label": "tool-inkling2-mini-iq3", "target": "head", "script": "tool_bench.py", "args": ["--reasoning-effort", "low"]},
+          {"label": "quiz-inkling2-mini-minimal", "target": "worker", "script": "audit_bench.py", "logs": "quiz_set/*/audit.log",
+           "args": ["--quiz", "--runs", "1", "--max-tokens", "16384", "--reasoning-effort", "minimal"]}
+        ],
+        [
+          {"label": "mt-inkling2-mini-iq3", "target": "head", "script": "multi_turn_bench.py", "args": ["--reasoning-effort", "low"]}
+        ],
+        [
+          {"label": "agent-inkling2-mini-iq3", "target": "head", "script": "agent_bench.py", "logs": "quiz_set/*/audit.log",
+           "args": ["--reasoning-effort", "low"]}
+        ],
+        [
+          {"label": "tool4-both-inkling2-mini", "target": "both", "script": "tool_bench.py",
+           "args": ["--parallel", "4", "--reasoning-effort", "low"],
+           "note": "4人を2つの Inkling のサーバーに2人ずつ振り分ける（両方を Inkling にした場合の4人同時）"}
+        ],
+        [
+          {"label": "mt4-both-inkling2-mini", "target": "both", "script": "multi_turn_bench.py",
+           "args": ["--parallel", "4", "--reasoning-effort", "low"]}
+        ],
+        [
+          {"label": "agent4-both-inkling2-mini", "target": "both", "script": "agent_bench.py", "logs": "quiz_set/*/audit.log",
+           "args": ["--parallel", "4", "--reasoning-effort", "low"]}
+        ]
+      ]
+    },
+    {
+      "name": "minicpm5-think",
+      "note": "MiniCPM5（推論あり）の残り：誤検知が再現するか（4回），4人同時（Head に2人）の tool_bench と agent_bench",
+      "head_server": ["-hf", "openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M", "-ngl", "99", "--device", "CUDA0",
+                      "-c", "65536", "-np", "2", "--jinja", "--min-p", "0"],
+      "groups": [
+        [
+          {"label": "agent-minicpm5-15b-a2.5b-think-r4", "target": "head", "script": "agent_bench.py", "logs": "quiz_set/*/audit.log",
+           "args": ["--runs", "4", "--think", "--max-tokens", "8192"]}
+        ],
+        [
+          {"label": "tool4-indep-minicpm5-15b-a2.5b-think", "target": "head", "script": "tool_bench.py",
+           "args": ["--parallel", "2", "--think", "--max-tokens", "8192"]}
+        ],
+        [
+          {"label": "agent4-indep-minicpm5-15b-a2.5b-think", "target": "head", "script": "agent_bench.py", "logs": "quiz_set/*/audit.log",
+           "args": ["--parallel", "2", "--think", "--max-tokens", "8192"]}
+        ]
+      ]
+    },
+    {
+      "name": "gemma4-12b",
+      "note": "これまでの第一候補 Gemma 4 12B を同じ測定で（quiz は測定済み）",
+      "head_server": ["-hf", "unsloth/gemma-4-12b-it-GGUF:Q4_K_M", "--no-mmproj", "-ngl", "99", "--device", "CUDA0",
+                      "-c", "65536", "-np", "2", "--jinja"],
+      "groups": [
+        [{"label": "tool-gemma4-12b", "target": "head", "script": "tool_bench.py", "args": []}],
+        [{"label": "mt-gemma4-12b", "target": "head", "script": "multi_turn_bench.py", "args": []}],
+        [{"label": "agent-gemma4-12b", "target": "head", "script": "agent_bench.py", "logs": "quiz_set/*/audit.log", "args": []}]
+      ]
+    },
+    {
+      "name": "gemma4-26b-head",
+      "note": "次点：Gemma 4 26B-A4B を 13.6GB に縮めて Head に載せる",
+      "head_server": ["-hf", "unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS", "--no-mmproj", "-ngl", "99", "--device", "CUDA0",
+                      "-c", "65536", "-np", "2", "--jinja"],
+      "groups": [
+        [{"label": "quiz-gemma4-26b-a4b-iq4xs", "target": "head", "script": "audit_bench.py", "logs": "quiz_set/*/audit.log",
+          "args": ["--quiz", "--runs", "1", "--max-tokens", "4096"]}],
+        [{"label": "tool-gemma4-26b-a4b-iq4xs", "target": "head", "script": "tool_bench.py", "args": []}],
+        [{"label": "mt-gemma4-26b-a4b-iq4xs", "target": "head", "script": "multi_turn_bench.py", "args": []}],
+        [{"label": "agent-gemma4-26b-a4b-iq4xs", "target": "head", "script": "agent_bench.py", "logs": "quiz_set/*/audit.log", "args": []}]
+      ]
+    }
+  ]
+}
