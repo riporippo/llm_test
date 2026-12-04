@@ -105,6 +105,8 @@ def main():
         print("quiz- / research1- / research2- で始まる label の行がありません")
         compare_report(a.csv, a.md, a.min_tps)
         agent_report("agent_bench_results.csv", a.md, a.min_tps)
+        tool_report("tool_bench_results.csv", a.md, a.min_tps)
+        mt_report("multi_turn_bench_results.csv", a.md, a.min_tps)
         return
     if a.md:
         print("| " + " | ".join(head) + " |")
@@ -121,6 +123,8 @@ def main():
     # 精度の項目ごとの内訳（どこで間違えたか）
     compare_report(a.csv, a.md, a.min_tps)
     agent_report("agent_bench_results.csv", a.md, a.min_tps)
+    tool_report("tool_bench_results.csv", a.md, a.min_tps)
+    mt_report("multi_turn_bench_results.csv", a.md, a.min_tps)
     print("\n項目ごとの正答数" + ("（精度）" if not a.md else ""))
     for name, ph in by.items():
         items = collections.OrderedDict()
@@ -184,6 +188,101 @@ def compare_report(path, md, min_tps):
           "全体の生成量：同時に投げた1セットの生成トークン数の合計を，全員が終わるまでの時間で割った値")
 
 
+def tool_report(path, md, min_tps):
+    """tool_bench_results.csv（BFCL のツール呼び出し）をラベルごとにまとめる"""
+    import os
+    if not os.path.exists(path):
+        return
+    by = collections.OrderedDict()
+    with open(path, newline="", encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            by.setdefault(r["label"], collections.OrderedDict())[(r["category"], r["id"])] = r  # 測り直しは新しいほうで置き換え
+    cats = ["simple", "multiple", "parallel", "parallel_multiple", "irrelevance"]
+    head = ["label", "同時"] + cats + ["平均", "形式の誤り", "応答 中央値", "生成 中央値", "生成 最小", "速度の合否"]
+    rows = []
+    for label, d in by.items():
+        rs = list(d.values())
+        accs, cells = [], []
+        for c in cats:
+            rc = [r for r in rs if r["category"] == c]
+            if rc:
+                acc = 100 * sum(1 for r in rc if r["ok"] == "True") / len(rc)
+                accs.append(acc)
+                cells.append(f"{acc:.0f}%")
+            else:
+                cells.append("―")
+        fmt_err = sum(1 for r in rs if "形式の誤り" in r["error"] or "JSON" in r["error"])
+        lat = [float(r["latency_s"]) for r in rs if r["latency_s"]]
+        tps = [float(r["gen_tps"]) for r in rs if r["gen_tps"] and int(r["completion_tokens"] or 0) > 5]
+        rows.append([label, rs[0].get("parallel", "")] + cells + [
+            fmt(sum(accs) / len(accs), 1, "%") if accs else "―", f"{fmt_err}/{len(rs)}",
+            fmt(med(lat), 2, " 秒"), fmt(med(tps), 1, " tok/s"), fmt(min(tps) if tps else None, 1, " tok/s"),
+            ("○" if tps and min(tps) >= min_tps else "×") if tps else "―"])
+    print("\nツール呼び出し（tool_bench_results.csv，BFCL）")
+    if md:
+        print("| " + " | ".join(head) + " |")
+        print("|" + "---|" * len(head))
+        for r in rows:
+            print("| " + " | ".join(str(c) for c in r) + " |")
+    else:
+        for r in [head] + rows:
+            print("  ".join(f"{c:<28s}" if i == 0 else f"{str(c):>10s}" for i, c in enumerate(r)))
+
+
+def pass_k(rs, key, ok):
+    """問題（key）ごとに回をまとめ，pass@k（1回でも正解）と pass^k（全回正解）を文字列で返す"""
+    by = collections.OrderedDict()
+    for r in rs:
+        by.setdefault(r[key], []).append(bool(ok(r)))
+    k = max(len(v) for v in by.values())
+    if k < 2:
+        return "―", "―"
+    at = 100 * sum(1 for v in by.values() if any(v)) / len(by)
+    hat = 100 * sum(1 for v in by.values() if len(v) == k and all(v)) / len(by)
+    return f"{at:.0f}%（k={k}）", f"{hat:.0f}%"
+
+
+def mt_report(path, md, min_tps):
+    """multi_turn_bench_results.csv（BFCL multi_turn：複数手順のツール呼び出し）をラベルごとにまとめる"""
+    import os
+    if not os.path.exists(path):
+        return
+    by = collections.OrderedDict()
+    with open(path, newline="", encoding="utf-8") as f:
+        for r in csv.DictReader(f):
+            by.setdefault(r["label"], collections.OrderedDict())[(r["category"], r["id"], r["run"])] = r
+    cats = ["base", "miss_param", "miss_func", "long_context"]
+    head = ["label", "同時"] + cats + ["pass@k", "pass^k", "道具/問", "実行できない呼び出し", "1問の時間", "生成 中央値",
+                                     "生成 最小", "速度の合否"]
+    rows = []
+    for label, d in by.items():
+        rs = list(d.values())
+        cells = []
+        for c in cats:
+            rc = [r for r in rs if r["category"] == c]
+            cells.append(f"{100 * sum(1 for r in rc if r['ok'] == 'True') / len(rc):.0f}%" if rc else "―")
+        for r in rs:
+            r["_key"] = (r["category"], r["id"])
+        at, hat = pass_k(rs, "_key", lambda r: r["ok"] == "True")
+        calls = sum(int(r["tool_calls"]) for r in rs)
+        bad = sum(int(r["bad_calls"]) for r in rs)
+        tps = [float(r["gen_tps"]) for r in rs if r["gen_tps"] and int(r["completion_tokens"] or 0) > 20]
+        rows.append([label, rs[0].get("parallel", "")] + cells + [
+            at, hat, fmt(calls / len(rs), 1), fmt(100 * bad / calls, 1, "%") if calls else "―",
+            fmt(med([float(r["wall_s"]) for r in rs if r["wall_s"]]), 0, " 秒"),
+            fmt(med(tps), 1, " tok/s"), fmt(min(tps) if tps else None, 1, " tok/s"),
+            ("○" if tps and min(tps) >= min_tps else "×") if tps else "―"])
+    print("\n複数手順のツール呼び出し（multi_turn_bench_results.csv，BFCL multi_turn）")
+    if md:
+        print("| " + " | ".join(head) + " |")
+        print("|" + "---|" * len(head))
+        for r in rows:
+            print("| " + " | ".join(str(c) for c in r) + " |")
+    else:
+        for r in [head] + rows:
+            print("  ".join(f"{c:<28s}" if i == 0 else f"{str(c):>10s}" for i, c in enumerate(r)))
+
+
 def agent_report(path, md, min_tps):
     """agent_bench_results.csv（エージェントの測定）をモデルごとにまとめる"""
     import os
@@ -193,23 +292,26 @@ def agent_report(path, md, min_tps):
     with open(path, newline="", encoding="utf-8") as f:
         for r in csv.DictReader(f):
             by.setdefault(r["label"], collections.OrderedDict())[(r["log"], r["run"])] = r  # 測り直しは新しいほうで置き換え
-    head = ["label", "精度", "正答率", "提出できた", "道具/問", "形式の誤り", "1問の時間", "生成 中央値", "生成 最小", "速度の合否"]
+    head = ["label", "精度", "正答率", "提出できた", "pass@k", "pass^k", "道具/問", "形式の誤り", "1問の時間", "生成 中央値",
+            "生成 最小", "速度の合否"]
     rows = []
     for label, d in by.items():
         rs = list(d.values())
+        at, hat = pass_k(rs, "log", lambda r: int(r["score_max"]) > 0 and int(r["score"]) / int(r["score_max"]) >= 0.85)
         sc, mx = sum(int(r["score"]) for r in rs), sum(int(r["score_max"]) for r in rs)
         calls = sum(int(r["tool_calls"]) for r in rs)
         bad = sum(int(r["bad_calls"]) for r in rs)
         tps = [float(r["gen_tps"]) for r in rs if float(r["gen_tps"] or 0) > 0]
         rows.append([
             label, f"{sc}/{mx}", fmt(100 * sc / mx, 1, "%") if mx else "―",
-            f"{sum(1 for r in rs if r['outcome'] == 'submitted')}/{len(rs)}",
+            f"{sum(1 for r in rs if r['outcome'] == 'submitted')}/{len(rs)}", at, hat,
             fmt(calls / len(rs), 1), fmt(100 * bad / calls, 1, "%") if calls else "―",
             fmt(med([float(r["wall_s"]) for r in rs]), 0, " 秒"),
             fmt(med(tps), 1, " tok/s"), fmt(min(tps) if tps else None, 1, " tok/s"),
             ("○" if tps and min(tps) >= min_tps else "×") if label.startswith(("agent4-", "cmp-")) or "agent4" in label else "―",
         ])
-    print("\nエージェント（agent_bench_results.csv）")
+    print("\nエージェント（agent_bench_results.csv．pass@k・pass^k は得点率 85% 以上を「解けた」とし，"
+          "k 回のうち1回でも／k 回とも解けた問題の割合．k は回数）")
     if md:
         print("| " + " | ".join(head) + " |")
         print("|" + "---|" * len(head))
