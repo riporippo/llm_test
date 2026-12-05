@@ -1,0 +1,24 @@
+model: unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS  urls: http://127.0.0.1:8080  parallel: 1  runs: 2  temperature: 0.7  think: False  max_steps: 30
+quiz_set/clean1/audit.log run1: submitted  3/3 点 | 道具 9 回（誤り 0、重複 1）| 9 手 | 9 秒 | 生成 72.9 tok/s | キャッシュ 82%
+quiz_set/clean2/audit.log run1: step_limit 0/3 点 | 道具 30 回（誤り 0、重複 24）| 30 手 | 24 秒 | 生成 71.4 tok/s | キャッシュ 97% | ×: 侵害なしと判定、攻撃元を挙げていない、仕掛けを挙げていない
+quiz_set/inc1/audit.log run1: submitted  11/11 点 | 道具 10 回（誤り 0、重複 0）| 10 手 | 19 秒 | 生成 70.1 tok/s | キャッシュ 88%
+quiz_set/inc2/audit.log run1: submitted  11/11 点 | 道具 10 回（誤り 0、重複 0）| 10 手 | 19 秒 | 生成 70.3 tok/s | キャッシュ 86%
+quiz_set/inc3/audit.log run1: submitted  11/11 点 | 道具 10 回（誤り 0、重複 0）| 10 手 | 19 秒 | 生成 70.1 tok/s | キャッシュ 88%
+quiz_set/inc4/audit.log run1: submitted  11/11 点 | 道具 7 回（誤り 0、重複 0）| 7 手 | 14 秒 | 生成 69.9 tok/s | キャッシュ 81%
+quiz_set/inc5/audit.log run1: submitted  11/11 点 | 道具 10 回（誤り 0、重複 0）| 10 手 | 18 秒 | 生成 70.2 tok/s | キャッシュ 87%
+quiz_set/clean1/audit.log run2: submitted  3/3 点 | 道具 7 回（誤り 0、重複 1）| 7 手 | 9 秒 | 生成 72.5 tok/s | キャッシュ 73%
+quiz_set/clean2/audit.log run2: step_limit 0/3 点 | 道具 30 回（誤り 0、重複 23）| 30 手 | 25 秒 | 生成 71.1 tok/s | キャッシュ 97% | ×: 侵害なしと判定、攻撃元を挙げていない、仕掛けを挙げていない
+quiz_set/inc1/audit.log run2: submitted  11/11 点 | 道具 10 回（誤り 0、重複 0）| 10 手 | 18 秒 | 生成 70.0 tok/s | キャッシュ 88%
+quiz_set/inc2/audit.log run2: submitted  11/11 点 | 道具 10 回（誤り 0、重複 0）| 10 手 | 18 秒 | 生成 70.3 tok/s | キャッシュ 86%
+quiz_set/inc3/audit.log run2: submitted  11/11 点 | 道具 10 回（誤り 0、重複 0）| 10 手 | 19 秒 | 生成 69.9 tok/s | キャッシュ 88%
+quiz_set/inc4/audit.log run2: submitted  11/11 点 | 道具 7 回（誤り 0、重複 0）| 7 手 | 14 秒 | 生成 69.9 tok/s | キャッシュ 81%
+quiz_set/inc5/audit.log run2: submitted  11/11 点 | 道具 10 回（誤り 0、重複 0）| 10 手 | 18 秒 | 生成 70.2 tok/s | キャッシュ 87%
+
+===== 結果
+精度: 116/122 点（95.1%）  終わり方: {'submitted': 12, 'step_limit': 2}
+道具: 1問あたり 12.1 回、形式の誤り 0 回（0.0%）、重複 49 回
+1問の時間: 中央値 18 秒（最大 25 秒）  全体 242 秒
+生成速度: 中央値 70.2 tok/s、最小 69.9 tok/s
+安定性（得点率 85% 以上を「解けた」とする）: pass@2 86%（1回でも解けた問題）、pass^2 86%（2 回とも解けた問題）／7 問
+キャッシュ: 入力の 90% をキャッシュから読んだ
+saved: agent_bench_results.csv（14 行追記）  やり取り: logs/agent_agent-gemma4-26b-a4b-iq4xs_20261204-2313.jsonl

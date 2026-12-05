@@ -1,0 +1,24 @@
+model: unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS  urls: http://127.0.0.1:8080  parallel: 1  runs: 2  temperature: 0.7  think: False  max_steps: 30
+quiz_set/clean1/audit.log run1: submitted  3/3 点 | 道具 3 回（誤り 0、重複 0）| 3 手 | 10 秒 | 生成 51.1 tok/s | キャッシュ 38%
+quiz_set/clean2/audit.log run1: submitted  3/3 点 | 道具 7 回（誤り 0、重複 0）| 6 手 | 25 秒 | 生成 50.4 tok/s | キャッシュ 78%
+quiz_set/inc1/audit.log run1: submitted  11/11 点 | 道具 10 回（誤り 0、重複 0）| 5 手 | 30 秒 | 生成 50.1 tok/s | キャッシュ 70%
+quiz_set/inc2/audit.log run1: submitted  11/11 点 | 道具 10 回（誤り 0、重複 0）| 5 手 | 31 秒 | 生成 50.3 tok/s | キャッシュ 70%
+quiz_set/inc3/audit.log run1: submitted  11/11 点 | 道具 10 回（誤り 0、重複 0）| 5 手 | 33 秒 | 生成 50.0 tok/s | キャッシュ 70%
+quiz_set/inc4/audit.log run1: submitted  11/11 点 | 道具 10 回（誤り 0、重複 0）| 5 手 | 32 秒 | 生成 50.0 tok/s | キャッシュ 71%
+quiz_set/inc5/audit.log run1: submitted  11/11 点 | 道具 10 回（誤り 0、重複 0）| 5 手 | 31 秒 | 生成 50.0 tok/s | キャッシュ 70%
+quiz_set/clean1/audit.log run2: submitted  3/3 点 | 道具 3 回（誤り 0、重複 0）| 3 手 | 9 秒 | 生成 50.8 tok/s | キャッシュ 53%
+quiz_set/clean2/audit.log run2: submitted  3/3 点 | 道具 6 回（誤り 0、重複 0）| 5 手 | 18 秒 | 生成 50.4 tok/s | キャッシュ 71%
+quiz_set/inc1/audit.log run2: submitted  11/11 点 | 道具 10 回（誤り 0、重複 0）| 5 手 | 32 秒 | 生成 50.0 tok/s | キャッシュ 70%
+quiz_set/inc2/audit.log run2: submitted  11/11 点 | 道具 10 回（誤り 0、重複 0）| 5 手 | 33 秒 | 生成 50.0 tok/s | キャッシュ 70%
+quiz_set/inc3/audit.log run2: submitted  11/11 点 | 道具 10 回（誤り 0、重複 0）| 5 手 | 29 秒 | 生成 50.1 tok/s | キャッシュ 70%
+quiz_set/inc4/audit.log run2: submitted  11/11 点 | 道具 10 回（誤り 0、重複 0）| 5 手 | 30 秒 | 生成 50.1 tok/s | キャッシュ 71%
+quiz_set/inc5/audit.log run2: submitted  11/11 点 | 道具 10 回（誤り 0、重複 0）| 5 手 | 32 秒 | 生成 50.1 tok/s | キャッシュ 70%
+
+===== 結果
+精度: 122/122 点（100.0%）  終わり方: {'submitted': 14}
+道具: 1問あたり 8.5 回、形式の誤り 0 回（0.0%）、重複 0 回
+1問の時間: 中央値 31 秒（最大 33 秒）  全体 376 秒
+生成速度: 中央値 50.1 tok/s、最小 50.0 tok/s
+安定性（得点率 85% 以上を「解けた」とする）: pass@2 100%（1回でも解けた問題）、pass^2 100%（2 回とも解けた問題）／7 問
+キャッシュ: 入力の 70% をキャッシュから読んだ
+saved: agent_bench_results.csv（14 行追記）  やり取り: logs/agent_agent-inkling2-mini-iq3_20261204-2132.jsonl

@@ -1,0 +1,62 @@
+model: unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS  urls: http://127.0.0.1:8080, http://172.18.1.57:8081  問題: 50（base）× 1 回  parallel: 4  temperature: 0.0  think: False
+  1/50 × multi_turn_base_194 r1  手数 4  呼び出し 3  26 秒  ターン1: 呼ぶべきターンで1回も呼ばなかった
+  2/50 × multi_turn_base_10 r1  手数 12  呼び出し 10  32 秒  ターン1: 状態が模範解答と違う（GorillaFileSystem.root）
+  3/50 × multi_turn_base_98 r1  手数 5  呼び出し 8  43 秒  ターン1: 状態が模範解答と違う（VehicleControlAPI.engine_state,brakePedalStatus）
+  4/50 × multi_turn_base_130 r1  手数 2  呼び出し 3  12 秒  ターン0: 状態が模範解答と違う（TradingBot.orders,order_counter）
+  5/50 × multi_turn_base_66 r1  手数 6  呼び出し 5  40 秒  ターン1: 状態が模範解答と違う（VehicleControlAPI.destination）
+  6/50 ○ multi_turn_base_103 r1  手数 14  呼び出し 9  27 秒
+  7/50 ○ multi_turn_base_107 r1  手数 12  呼び出し 7  77 秒
+  8/50 × multi_turn_base_122 r1  手数 3  呼び出し 3  11 秒  ターン0: 状態が模範解答と違う（TradingBot.orders,order_counter）
+  9/50 ○ multi_turn_base_124 r1  手数 7  呼び出し 6  48 秒
+  10/50 ○ multi_turn_base_149 r1  手数 12  呼び出し 8  24 秒
+  11/50 ○ multi_turn_base_91 r1  手数 5  呼び出し 4  32 秒
+  12/50 ○ multi_turn_base_77 r1  手数 8  呼び出し 6  56 秒
+  13/50 ○ multi_turn_base_55 r1  手数 16  呼び出し 11  51 秒
+  14/50 ○ multi_turn_base_129 r1  手数 11  呼び出し 9  38 秒
+  15/50 × multi_turn_base_72 r1  手数 14  呼び出し 11  38 秒  ターン3: 模範解答の実行結果が含まれない（{"login_status": true, "message": "User 'USR005' logged in successfully."}）
+  16/50 × multi_turn_base_185 r1  手数 4  呼び出し 3  25 秒  ターン0: 模範解答の実行結果が含まれない（{"budget_limit": 2000.0}）
+  17/50 × multi_turn_base_158 r1  手数 1  呼び出し 0  10 秒  ターン0: 呼ぶべきターンで1回も呼ばなかった
+  18/50 ○ multi_turn_base_35 r1  手数 18  呼び出し 16  69 秒
+  19/50 ○ multi_turn_base_136 r1  手数 10  呼び出し 7  25 秒
+  20/50 × multi_turn_base_154 r1  手数 5  呼び出し 3  25 秒  ターン1: 模範解答の実行結果が含まれない（{"travel_cost_list": [180.0]}）
+  21/50 ○ multi_turn_base_37 r1  手数 10  呼び出し 7  23 秒
+  22/50 ○ multi_turn_base_24 r1  手数 15  呼び出し 13  75 秒
+  23/50 ○ multi_turn_base_64 r1  手数 10  呼び出し 8  62 秒
+  24/50 × multi_turn_base_79 r1  手数 4  呼び出し 2  30 秒  ターン1: 状態が模範解答と違う（VehicleControlAPI.engine_state,remainingUnlockedDoors,doorStatus,brakePedalStatus）
+  25/50 × multi_turn_base_25 r1  手数 8  呼び出し 5  18 秒  ターン2: 模範解答の実行結果が含まれない（{"current_working_directory": "Research2023"}）
+  26/50 ○ multi_turn_base_120 r1  手数 9  呼び出し 7  26 秒
+  27/50 ○ multi_turn_base_84 r1  手数 9  呼び出し 9  35 秒
+  28/50 × multi_turn_base_175 r1  手数 2  呼び出し 2  12 秒  ターン0: 状態が模範解答と違う（TravelAPI.credit_card_list,booking_record）
+  29/50 × multi_turn_base_18 r1  手数 12  呼び出し 14  56 秒  ターン1: 模範解答の実行結果が含まれない（{"sorted_content": "Summary of monthly activities and achievements."}）
+  30/50 ○ multi_turn_base_111 r1  手数 13  呼び出し 9  23 秒
+  31/50 × multi_turn_base_156 r1  手数 1  呼び出し 0  6 秒  ターン0: 呼ぶべきターンで1回も呼ばなかった
+  32/50 × multi_turn_base_143 r1  手数 12  呼び出し 12  69 秒  ターン3: 状態が模範解答と違う（MessageAPI.generated_ids,inbox,message_count,current_user）
+  33/50 × multi_turn_base_52 r1  手数 2  呼び出し 2  11 秒  ターン0: 状態が模範解答と違う（VehicleControlAPI.engine_state,brakePedalStatus）
+  34/50 ○ multi_turn_base_163 r1  手数 5  呼び出し 4  59 秒
+  35/50 × multi_turn_base_190 r1  手数 2  呼び出し 3  7 秒  ターン0: 状態が模範解答と違う（TravelAPI.credit_card_list,booking_record）
+  36/50 ○ multi_turn_base_80 r1  手数 14  呼び出し 11  111 秒
+  37/50 ○ multi_turn_base_90 r1  手数 18  呼び出し 15  133 秒
+  38/50 × multi_turn_base_133 r1  手数 4  呼び出し 5  13 秒  ターン0: 模範解答の実行結果が含まれない（{"watchlist": ["NVDA", "AAPL"]}）
+  39/50 ○ multi_turn_base_113 r1  手数 6  呼び出し 5  41 秒
+  40/50 ○ multi_turn_base_141 r1  手数 14  呼び出し 10  101 秒
+  41/50 × multi_turn_base_140 r1  手数 9  呼び出し 7  30 秒  ターン2: 状態が模範解答と違う（TicketAPI.ticket_queue）
+  42/50 ○ multi_turn_base_3 r1  手数 14  呼び出し 13  28 秒
+  43/50 × multi_turn_base_195 r1  手数 7  呼び出し 5  49 秒  ターン2: 呼ぶべきターンで1回も呼ばなかった
+  44/50 ○ multi_turn_base_15 r1  手数 14  呼び出し 12  49 秒
+  45/50 × multi_turn_base_23 r1  手数 6  呼び出し 6  26 秒  ターン0: 状態が模範解答と違う（GorillaFileSystem.root）
+  46/50 ○ multi_turn_base_126 r1  手数 9  呼び出し 6  24 秒
+  47/50 ○ multi_turn_base_102 r1  手数 12  呼び出し 8  35 秒
+  48/50 ○ multi_turn_base_85 r1  手数 11  呼び出し 11  34 秒
+  49/50 ○ multi_turn_base_0 r1  手数 22  呼び出し 19  53 秒
+  50/50 ○ multi_turn_base_62 r1  手数 15  呼び出し 14  35 秒
+
+===== 正確さ
+  base          正答率  56.0%（50 回）  誤り: 状態が模範解答と違う 12、模範解答の実行結果が含まれない 6、呼ぶべきターンで1回も呼ばなかった 4
+  道具: 1問あたり 7.5 回，実行できなかった呼び出し 0 回，最大の入力長 7711 トークン
+
+===== 速度
+  1問の時間: 中央値 33 秒，最大 133 秒
+  生成速度: 中央値 33.0 tok/s，最小 15.8 tok/s
+  全体: 50 回を 507 秒
+
+saved: multi_turn_bench_results.csv（50 行追記）  やり取り: /home/isl/llm_test/bench/logs/mt_mt4-both-inkling2-mini_20261204-2145.jsonl

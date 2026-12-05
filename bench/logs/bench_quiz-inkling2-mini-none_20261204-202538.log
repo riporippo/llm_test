@@ -1,0 +1,59 @@
+Starting benchmark...
+Health Check
+Health check passed: http://172.18.1.57:8081/
+model: /home/isl/models/Inkling-2-Mini-UD-Q4_K_M.gguf  n_ctx: 65536  mode: quiz  temperature: 0.0  think: False  max_tokens: 16384  reasoning_effort: none
+warm-up ...
+
+log: quiz_set/clean1/audit.log（34 行、7,776 文字）
+run1: 入力 3967 tok  1287.3 tok/s | 生成 1745 tok  52.2 tok/s | 計   36.5 s | stop | 2/3 点  ×: 攻撃元を挙げていない
+
+log: quiz_set/clean2/audit.log（74 行、14,980 文字）
+run1: 入力 7321 tok  1288.4 tok/s | 生成 5355 tok  50.7 tok/s | 計  111.3 s | stop | 3/3 点
+
+log: quiz_set/inc1/audit.log（71 行、14,692 文字）
+run1: 入力 7379 tok  1261.3 tok/s | 生成 6678 tok  50.5 tok/s | 計  138.1 s | stop | 11/11 点
+
+log: quiz_set/inc2/audit.log（69 行、14,240 文字）
+run1: 入力 7221 tok  1274.6 tok/s | 生成 16384 tok  49.2 tok/s | 計  338.4 s | length | 0/11 点  ×: 侵害ありと判定、攻撃元 IP、アカウント、侵入時刻（±60秒）、接続先 IP、接続先ポート、スクリプトの取得・実行、UID 0 の利用者の追加、cron の仕掛け、SSH 鍵の仕掛け、痕跡の消去  （JSON なし）
+  ! 回答が空です（finish_reason=length、推論 34317 字）。推論だけで上限を使い切った可能性があります。--max-tokens を増やすか、推論を切ってください
+
+log: quiz_set/inc3/audit.log（72 行、14,910 文字）
+run1: 入力 7486 tok  1259.7 tok/s | 生成 15925 tok  49.2 tok/s | 計  329.4 s | stop | 11/11 点
+
+log: quiz_set/inc4/audit.log（72 行、14,907 文字）
+run1: 入力 7461 tok  1257.3 tok/s | 生成 6190 tok  50.5 tok/s | 計  128.6 s | stop | 11/11 点
+
+log: quiz_set/inc5/audit.log（66 行、13,550 文字）
+run1: 入力 6916 tok  1259.5 tok/s | 生成 16384 tok  49.3 tok/s | 計  337.9 s | length | 0/11 点  ×: 侵害ありと判定、攻撃元 IP、アカウント、侵入時刻（±60秒）、接続先 IP、接続先ポート、スクリプトの取得・実行、UID 0 の利用者の追加、cron の仕掛け、SSH 鍵の仕掛け、痕跡の消去  （JSON なし）
+  ! 回答が空です（finish_reason=length、推論 22643 字）。推論だけで上限を使い切った可能性があります。--max-tokens を増やすか、推論を切ってください
+
+===== 結果（中央値）
+入力処理: 1261.3 tok/s
+生成:     50.5 tok/s（1人あたり。最小 49.2）
+1回の時間: 138.1 s
+
+===== 精度
+quiz_set/clean1/audit.log: 2/3 点（1 回）
+quiz_set/clean2/audit.log: 3/3 点（1 回）
+quiz_set/inc1/audit.log: 11/11 点（1 回）
+quiz_set/inc2/audit.log: 0/11 点（1 回）
+quiz_set/inc3/audit.log: 11/11 点（1 回）
+quiz_set/inc4/audit.log: 11/11 点（1 回）
+quiz_set/inc5/audit.log: 0/11 点（1 回）
+合計: 38/61 点（62.3%）  JSON を出力できた回: 5/7
+  侵害なしと判定: 2/2
+  攻撃元を挙げていない: 1/2
+  仕掛けを挙げていない: 2/2
+  侵害ありと判定: 3/5
+  攻撃元 IP: 3/5
+  アカウント: 3/5
+  侵入時刻（±60秒）: 3/5
+  接続先 IP: 3/5
+  接続先ポート: 3/5
+  スクリプトの取得・実行: 3/5
+  UID 0 の利用者の追加: 3/5
+  cron の仕掛け: 3/5
+  SSH 鍵の仕掛け: 3/5
+  痕跡の消去: 3/5
+
+saved: audit_bench_results.csv（7 行追記）

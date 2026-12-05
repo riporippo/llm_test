@@ -1,0 +1,24 @@
+model: unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS  urls: http://127.0.0.1:8080, http://172.18.1.57:8081  parallel: 4  runs: 2  temperature: 0.7  think: False  max_steps: 30
+quiz_set/clean1/audit.log run1: submitted  3/3 点 | 道具 3 回（誤り 0、重複 0）| 3 手 | 22 秒 | 生成 21.1 tok/s | キャッシュ 38%
+quiz_set/inc2/audit.log run1: submitted  11/11 点 | 道具 12 回（誤り 0、重複 0）| 7 手 | 53 秒 | 生成 31.8 tok/s | キャッシュ 79%
+quiz_set/inc1/audit.log run1: submitted  11/11 点 | 道具 10 回（誤り 0、重複 0）| 5 手 | 55 秒 | 生成 26.3 tok/s | キャッシュ 65%
+quiz_set/inc3/audit.log run1: submitted  11/11 点 | 道具 10 回（誤り 0、重複 0）| 5 手 | 51 秒 | 生成 27.9 tok/s | キャッシュ 70%
+quiz_set/clean2/audit.log run1: submitted  3/3 点 | 道具 8 回（誤り 0、重複 0）| 6 手 | 74 秒 | 生成 27.7 tok/s | キャッシュ 75%
+quiz_set/clean1/audit.log run2: submitted  3/3 点 | 道具 3 回（誤り 0、重複 0）| 3 手 | 6 秒 | 生成 37.5 tok/s | キャッシュ 97%
+quiz_set/inc4/audit.log run1: submitted  11/11 点 | 道具 10 回（誤り 0、重複 0）| 5 手 | 43 秒 | 生成 27.3 tok/s | キャッシュ 70%
+quiz_set/inc5/audit.log run1: submitted  11/11 点 | 道具 10 回（誤り 0、重複 0）| 5 手 | 49 秒 | 生成 26.3 tok/s | キャッシュ 70%
+quiz_set/clean2/audit.log run2: submitted  2/3 点 | 道具 7 回（誤り 0、重複 0）| 6 手 | 41 秒 | 生成 27.0 tok/s | キャッシュ 79% | ×: 攻撃元を挙げていない
+quiz_set/inc1/audit.log run2: submitted  11/11 点 | 道具 10 回（誤り 0、重複 0）| 5 手 | 47 秒 | 生成 26.2 tok/s | キャッシュ 71%
+quiz_set/inc2/audit.log run2: submitted  11/11 点 | 道具 10 回（誤り 0、重複 0）| 5 手 | 45 秒 | 生成 26.9 tok/s | キャッシュ 71%
+quiz_set/inc4/audit.log run2: submitted  11/11 点 | 道具 10 回（誤り 0、重複 0）| 5 手 | 34 秒 | 生成 37.5 tok/s | キャッシュ 70%
+quiz_set/inc3/audit.log run2: submitted  11/11 点 | 道具 10 回（誤り 0、重複 0）| 5 手 | 52 秒 | 生成 26.3 tok/s | キャッシュ 69%
+quiz_set/inc5/audit.log run2: submitted  11/11 点 | 道具 9 回（誤り 0、重複 0）| 7 手 | 37 秒 | 生成 39.0 tok/s | キャッシュ 80%
+
+===== 結果
+精度: 121/122 点（99.2%）  終わり方: {'submitted': 14}
+道具: 1問あたり 8.7 回、形式の誤り 0 回（0.0%）、重複 0 回
+1問の時間: 中央値 46 秒（最大 74 秒）  全体 162 秒
+生成速度: 中央値 27.1 tok/s、最小 21.1 tok/s
+安定性（得点率 85% 以上を「解けた」とする）: pass@2 100%（1回でも解けた問題）、pass^2 86%（2 回とも解けた問題）／7 問
+キャッシュ: 入力の 73% をキャッシュから読んだ
+saved: agent_bench_results.csv（14 行追記）  やり取り: logs/agent_agent4-both-inkling2-mini_20261204-2153.jsonl

@@ -1,0 +1,27 @@
+model: openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M  urls: http://127.0.0.1:8080  問題数: 250（simple, multiple, parallel, parallel_multiple, irrelevance）  parallel: 2  temperature: 0.0  think: True
+  25/250 問  正答率 100.0%
+  50/250 問  正答率 94.0%
+  75/250 問  正答率 93.3%
+  100/250 問  正答率 95.0%
+  125/250 問  正答率 94.4%
+  150/250 問  正答率 94.7%
+  175/250 問  正答率 93.7%
+  200/250 問  正答率 93.5%
+  225/250 問  正答率 92.4%
+  250/250 問  正答率 92.0%
+
+===== 正確さ（カテゴリごとの正答率）
+  simple              94.0%（50 問）  誤り: 引数の値が違う 2、関数名が違う 1
+  multiple            96.0%（50 問）  誤り: 引数の値が違う 2
+  parallel            94.0%（50 問）  誤り: estimate_population の正しい呼び出しがない 1、呼び出しの数が違う 1、protein_info.get_sequence_and_3D の正しい呼び出しがない 1
+  parallel_multiple   90.0%（50 問）  誤り: 呼び出しの数が違う 2、random_forest.train の正しい呼び出しがない 1、physical.calc_work の正しい呼び出しがない 1
+  irrelevance         86.0%（50 問）  誤り: 呼ぶべきでない関数を呼んだ 7
+  平均                  92.0%（カテゴリの単純平均．BFCL の非 live 全体の算出に近い）
+  形式の誤り（呼び出しを本文に書いた・引数が JSON でない）: 0 問，関数を呼ばず本文で答えた: 0 問
+
+===== 速度
+  応答時間: 中央値 2.45 秒，95% 点 11.67 秒，最大 51.93 秒
+  生成速度: 中央値 103.0 tok/s，最小 68.0 tok/s
+  全体: 250 問を 515 秒（0.49 問/秒）
+
+saved: tool_bench_results.csv（250 行追記）

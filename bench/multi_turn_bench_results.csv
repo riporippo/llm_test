@@ -299,3 +299,203 @@ datetime,label,model,url,parallel,temperature,category,id,run,ok,fail_turn,error
 2026-12-04T20:12:30,mt4-minicpm5-15b-a2.5b-think,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_0,1,False,3,状態が模範解答と違う（GorillaFileSystem.root）,4,8,10,0,90.59,11003,8238,93.2
 2026-12-04T20:12:40,mt4-minicpm5-15b-a2.5b-think,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_85,1,False,0,"模範解答の実行結果が含まれない（{""canDrive"": false}）",2,3,3,0,35.81,4126,3262,91.81
 2026-12-04T20:13:01,mt4-minicpm5-15b-a2.5b-think,openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_62,1,False,1,"状態が模範解答と違う（VehicleControlAPI.remainingUnlockedDoors,doorStatus）",4,6,6,0,30.69,7160,3608,120.09
+2026-12-04T21:14:22,mt-inkling2-mini-iq3,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_98,1,True,,,3,11,13,0,29.25,7197,1004,52.88
+2026-12-04T21:14:41,mt-inkling2-mini-iq3,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_194,1,False,1,呼ぶべきターンで1回も呼ばなかった,6,5,3,0,19.54,4498,720,53.46
+2026-12-04T21:15:05,mt-inkling2-mini-iq3,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_107,1,True,,,5,12,7,0,23.65,3787,905,53.89
+2026-12-04T21:15:43,mt-inkling2-mini-iq3,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_10,1,True,,,5,21,17,0,37.8,5154,1497,53.6
+2026-12-04T21:16:12,mt-inkling2-mini-iq3,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_66,1,False,2,状態が模範解答と違う（VehicleControlAPI.parkingBrakeStatus）,4,11,12,0,29.7,5027,1176,53.56
+2026-12-04T21:16:25,mt-inkling2-mini-iq3,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_130,1,False,0,"状態が模範解答と違う（TradingBot.orders,order_counter）",5,2,3,0,12.81,2925,480,53.89
+2026-12-04T21:16:43,mt-inkling2-mini-iq3,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_124,1,True,,,3,7,6,0,18.35,6047,660,53.14
+2026-12-04T21:17:13,mt-inkling2-mini-iq3,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_103,1,True,,,5,16,11,0,29.96,5328,1103,53.55
+2026-12-04T21:17:32,mt-inkling2-mini-iq3,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_77,1,True,,,3,8,6,0,18.29,6128,501,53.15
+2026-12-04T21:17:42,mt-inkling2-mini-iq3,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_122,1,False,0,"状態が模範解答と違う（TradingBot.orders,order_counter）",4,2,2,0,10.31,2825,353,54.01
+2026-12-04T21:18:00,mt-inkling2-mini-iq3,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_91,1,True,,,2,5,5,0,17.82,5208,598,53.36
+2026-12-04T21:18:23,mt-inkling2-mini-iq3,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_149,1,True,,,5,12,8,0,22.92,4968,790,53.55
+2026-12-04T21:18:47,mt-inkling2-mini-iq3,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_55,1,False,2,状態が模範解答と違う（TicketAPI.ticket_queue）,5,12,9,0,23.81,5958,771,53.29
+2026-12-04T21:19:09,mt-inkling2-mini-iq3,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_129,1,False,3,呼ぶべきターンで1回も呼ばなかった,4,9,6,0,22.9,4980,807,53.37
+2026-12-04T21:19:43,mt-inkling2-mini-iq3,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_35,1,True,,,3,17,15,0,33.26,7115,1165,52.93
+2026-12-04T21:20:12,mt-inkling2-mini-iq3,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_72,1,False,3,"模範解答の実行結果が含まれない（{""login_status"": true, ""message"": ""User 'USR005' logged in successfully.""}）",5,15,11,0,29.2,5846,1033,53.25
+2026-12-04T21:20:27,mt-inkling2-mini-iq3,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_185,1,False,0,"模範解答の実行結果が含まれない（{""budget_limit"": 2000.0}）",3,3,3,0,15.35,5305,455,53.25
+2026-12-04T21:20:53,mt-inkling2-mini-iq3,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_24,1,True,,,4,12,10,0,25.61,5925,889,53.35
+2026-12-04T21:21:00,mt-inkling2-mini-iq3,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_158,1,False,0,呼ぶべきターンで1回も呼ばなかった,3,1,0,0,7.22,3777,134,53.54
+2026-12-04T21:21:22,mt-inkling2-mini-iq3,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_64,1,True,,,2,10,8,0,21.77,4401,811,53.74
+2026-12-04T21:21:48,mt-inkling2-mini-iq3,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_136,1,True,,,4,11,8,0,25.83,6140,875,53.08
+2026-12-04T21:22:03,mt-inkling2-mini-iq3,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_154,1,False,1,"模範解答の実行結果が含まれない（{""travel_cost_list"": [180.0]}）",5,4,2,0,15.53,5342,458,53.1
+2026-12-04T21:22:28,mt-inkling2-mini-iq3,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_37,1,True,,,3,10,7,0,25.08,4472,991,53.67
+2026-12-04T21:22:55,mt-inkling2-mini-iq3,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_79,1,True,,,3,10,8,0,26.22,4696,1022,53.45
+2026-12-04T21:23:08,mt-inkling2-mini-iq3,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_25,1,False,2,"模範解答の実行結果が含まれない（{""current_working_directory"": ""Research2023""}）",4,9,6,0,13.6,3983,580,53.67
+2026-12-04T21:23:39,mt-inkling2-mini-iq3,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_18,1,False,1,"模範解答の実行結果が含まれない（{""sorted_content"": ""Summary of monthly activities and achievements.""}）",3,11,14,0,30.54,6599,1116,53.11
+2026-12-04T21:23:58,mt-inkling2-mini-iq3,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_84,1,True,,,2,10,11,0,19.26,4580,844,53.77
+2026-12-04T21:24:14,mt-inkling2-mini-iq3,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_120,1,True,,,3,9,7,0,16.46,3456,566,53.95
+2026-12-04T21:24:44,mt-inkling2-mini-iq3,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_143,1,False,3,"状態が模範解答と違う（MessageAPI.generated_ids,inbox,message_count,current_user）",4,12,10,0,29.53,5032,1146,53.5
+2026-12-04T21:25:02,mt-inkling2-mini-iq3,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_175,1,False,0,"状態が模範解答と違う（TravelAPI.credit_card_list,booking_record）",2,4,5,0,17.62,6289,506,52.92
+2026-12-04T21:25:48,mt-inkling2-mini-iq3,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_90,1,True,,,4,18,15,0,46.04,7736,1821,52.87
+2026-12-04T21:26:08,mt-inkling2-mini-iq3,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_111,1,True,,,4,11,7,0,19.98,4885,861,53.65
+2026-12-04T21:26:39,mt-inkling2-mini-iq3,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_80,1,True,,,5,14,11,0,31.23,7165,1057,52.91
+2026-12-04T21:26:52,mt-inkling2-mini-iq3,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_156,1,False,0,"状態が模範解答と違う（TravelAPI.credit_card_list,booking_record）",5,3,3,0,13.05,5543,327,53.22
+2026-12-04T21:27:15,mt-inkling2-mini-iq3,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_163,1,True,,,2,6,6,0,23.22,4891,910,53.33
+2026-12-04T21:27:34,mt-inkling2-mini-iq3,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_52,1,False,0,状態が模範解答と違う（VehicleControlAPI.brakePedalStatus）,4,6,6,0,19.31,6015,602,52.97
+2026-12-04T21:28:00,mt-inkling2-mini-iq3,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_141,1,True,,,5,14,9,0,25.17,5146,875,53.38
+2026-12-04T21:28:08,mt-inkling2-mini-iq3,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_190,1,False,0,"状態が模範解答と違う（TravelAPI.credit_card_list,booking_record）",5,3,4,0,8.7,5575,391,53.23
+2026-12-04T21:28:18,mt-inkling2-mini-iq3,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_113,1,True,,,2,6,5,0,9.62,4211,371,53.77
+2026-12-04T21:28:41,mt-inkling2-mini-iq3,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_133,1,True,,,2,7,6,0,22.69,4866,828,53.32
+2026-12-04T21:29:08,mt-inkling2-mini-iq3,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_195,1,False,2,"状態が模範解答と違う（TwitterAPI.tweets,tweet_counter）",4,8,6,0,27.3,6861,970,53.01
+2026-12-04T21:29:43,mt-inkling2-mini-iq3,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_15,1,True,,,5,13,11,0,34.96,7279,1288,52.93
+2026-12-04T21:30:00,mt-inkling2-mini-iq3,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_140,1,False,2,状態が模範解答と違う（TicketAPI.ticket_queue）,4,9,7,0,17.51,5177,749,53.46
+2026-12-04T21:30:16,mt-inkling2-mini-iq3,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_3,1,True,,,2,8,7,0,15.36,3939,491,53.74
+2026-12-04T21:30:30,mt-inkling2-mini-iq3,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_23,1,False,0,状態が模範解答と違う（GorillaFileSystem.root）,3,6,6,0,14.01,5072,380,53.29
+2026-12-04T21:30:46,mt-inkling2-mini-iq3,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_102,1,False,4,状態が模範解答と違う（TicketAPI.ticket_queue）,5,11,7,0,16.79,5180,677,53.51
+2026-12-04T21:31:27,mt-inkling2-mini-iq3,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_0,1,True,,,4,24,20,0,40.09,7144,1429,53.12
+2026-12-04T21:31:41,mt-inkling2-mini-iq3,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_126,1,True,,,4,9,5,0,14.31,3426,443,54.3
+2026-12-04T21:31:53,mt-inkling2-mini-iq3,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_85,1,False,0,"模範解答の実行結果が含まれない（{""canDrive"": false}）",2,3,3,0,12.36,3657,414,53.93
+2026-12-04T21:32:26,mt-inkling2-mini-iq3,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_62,1,True,,,4,15,14,0,32.69,6167,1216,53.27
+2026-12-04T21:45:48,mt4-both-inkling2-mini,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://172.18.1.57:8081,4,0.0,base,multi_turn_base_194,1,False,1,呼ぶべきターンで1回も呼ばなかった,6,4,3,0,25.95,4397,605,33.69
+2026-12-04T21:45:55,mt4-both-inkling2-mini,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://172.18.1.57:8081,4,0.0,base,multi_turn_base_10,1,False,1,状態が模範解答と違う（GorillaFileSystem.root）,5,12,10,0,32.12,4293,847,38.89
+2026-12-04T21:46:05,mt4-both-inkling2-mini,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,4,0.0,base,multi_turn_base_98,1,False,1,"状態が模範解答と違う（VehicleControlAPI.engine_state,brakePedalStatus）",3,5,8,0,42.75,6585,967,31.14
+2026-12-04T21:46:07,mt4-both-inkling2-mini,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://172.18.1.57:8081,4,0.0,base,multi_turn_base_130,1,False,0,"状態が模範解答と違う（TradingBot.orders,order_counter）",5,2,3,0,12.07,2928,484,52.69
+2026-12-04T21:46:28,mt4-both-inkling2-mini,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,4,0.0,base,multi_turn_base_66,1,False,1,状態が模範解答と違う（VehicleControlAPI.destination）,4,6,5,0,40.0,4286,763,29.82
+2026-12-04T21:46:33,mt4-both-inkling2-mini,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://172.18.1.57:8081,4,0.0,base,multi_turn_base_103,1,True,,,5,14,9,0,26.58,5072,951,52.38
+2026-12-04T21:46:39,mt4-both-inkling2-mini,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,4,0.0,base,multi_turn_base_107,1,True,,,5,12,7,0,76.9,3861,993,29.27
+2026-12-04T21:46:45,mt4-both-inkling2-mini,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://172.18.1.57:8081,4,0.0,base,multi_turn_base_122,1,False,0,"状態が模範解答と違う（TradingBot.orders,order_counter）",4,3,3,0,11.4,3065,534,53.01
+2026-12-04T21:46:53,mt4-both-inkling2-mini,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,4,0.0,base,multi_turn_base_124,1,True,,,3,7,6,0,47.87,6039,646,28.42
+2026-12-04T21:47:09,mt4-both-inkling2-mini,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://172.18.1.57:8081,4,0.0,base,multi_turn_base_149,1,True,,,5,12,8,0,24.12,5008,828,51.6
+2026-12-04T21:47:12,mt4-both-inkling2-mini,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,4,0.0,base,multi_turn_base_91,1,True,,,2,5,4,0,32.23,4997,412,32.09
+2026-12-04T21:47:25,mt4-both-inkling2-mini,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,4,0.0,base,multi_turn_base_77,1,True,,,3,8,6,0,56.49,6183,551,18.91
+2026-12-04T21:47:44,mt4-both-inkling2-mini,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,4,0.0,base,multi_turn_base_55,1,True,,,5,16,11,0,50.7,6135,813,33.94
+2026-12-04T21:47:47,mt4-both-inkling2-mini,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://172.18.1.57:8081,4,0.0,base,multi_turn_base_129,1,True,,,4,11,9,0,37.9,5547,1104,35.24
+2026-12-04T21:48:03,mt4-both-inkling2-mini,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://172.18.1.57:8081,4,0.0,base,multi_turn_base_72,1,False,3,"模範解答の実行結果が含まれない（{""login_status"": true, ""message"": ""User 'USR005' logged in successfully.""}）",5,14,11,0,38.01,5642,821,29.02
+2026-12-04T21:48:09,mt4-both-inkling2-mini,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,4,0.0,base,multi_turn_base_185,1,False,0,"模範解答の実行結果が含まれない（{""budget_limit"": 2000.0}）",3,4,3,0,25.11,5384,488,27.17
+2026-12-04T21:48:13,mt4-both-inkling2-mini,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,4,0.0,base,multi_turn_base_158,1,False,0,呼ぶべきターンで1回も呼ばなかった,3,1,0,0,9.78,3777,144,33.71
+2026-12-04T21:48:21,mt4-both-inkling2-mini,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,4,0.0,base,multi_turn_base_35,1,True,,,3,18,16,0,68.87,7246,1271,26.42
+2026-12-04T21:48:37,mt4-both-inkling2-mini,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,4,0.0,base,multi_turn_base_136,1,True,,,4,10,7,0,24.68,6088,800,51.63
+2026-12-04T21:48:46,mt4-both-inkling2-mini,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://172.18.1.57:8081,4,0.0,base,multi_turn_base_154,1,False,1,"模範解答の実行結果が含まれない（{""travel_cost_list"": [180.0]}）",5,5,3,0,25.13,5439,499,34.29
+2026-12-04T21:49:00,mt4-both-inkling2-mini,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,4,0.0,base,multi_turn_base_37,1,True,,,3,10,7,0,22.62,4329,845,53.61
+2026-12-04T21:49:02,mt4-both-inkling2-mini,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://172.18.1.57:8081,4,0.0,base,multi_turn_base_24,1,True,,,4,15,13,0,75.14,6448,1364,31.38
+2026-12-04T21:49:11,mt4-both-inkling2-mini,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://172.18.1.57:8081,4,0.0,base,multi_turn_base_64,1,True,,,2,10,8,0,62.24,4505,910,24.38
+2026-12-04T21:49:16,mt4-both-inkling2-mini,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://172.18.1.57:8081,4,0.0,base,multi_turn_base_79,1,False,1,"状態が模範解答と違う（VehicleControlAPI.engine_state,remainingUnlockedDoors,doorStatus,brakePedalStatus）",3,4,2,0,29.94,3701,420,25.15
+2026-12-04T21:49:18,mt4-both-inkling2-mini,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,4,0.0,base,multi_turn_base_25,1,False,2,"模範解答の実行結果が含まれない（{""current_working_directory"": ""Research2023""}）",4,8,5,0,17.76,3932,584,42.99
+2026-12-04T21:49:41,mt4-both-inkling2-mini,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://172.18.1.57:8081,4,0.0,base,multi_turn_base_120,1,True,,,3,9,7,0,25.55,3488,596,31.42
+2026-12-04T21:49:46,mt4-both-inkling2-mini,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,4,0.0,base,multi_turn_base_84,1,True,,,2,9,9,0,34.91,4489,835,30.19
+2026-12-04T21:49:54,mt4-both-inkling2-mini,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://172.18.1.57:8081,4,0.0,base,multi_turn_base_175,1,False,0,"状態が模範解答と違う（TravelAPI.credit_card_list,booking_record）",2,2,2,0,12.49,5986,249,36.14
+2026-12-04T21:49:58,mt4-both-inkling2-mini,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://172.18.1.57:8081,4,0.0,base,multi_turn_base_18,1,False,1,"模範解答の実行結果が含まれない（{""sorted_content"": ""Summary of monthly activities and achievements.""}）",3,12,14,0,55.86,6722,1115,25.82
+2026-12-04T21:50:16,mt4-both-inkling2-mini,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://172.18.1.57:8081,4,0.0,base,multi_turn_base_111,1,True,,,4,13,9,0,22.81,4890,734,51.79
+2026-12-04T21:50:22,mt4-both-inkling2-mini,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://172.18.1.57:8081,4,0.0,base,multi_turn_base_156,1,False,0,呼ぶべきターンで1回も呼ばなかった,5,1,0,0,6.01,5213,81,51.82
+2026-12-04T21:50:27,mt4-both-inkling2-mini,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,4,0.0,base,multi_turn_base_143,1,False,3,"状態が模範解答と違う（MessageAPI.generated_ids,inbox,message_count,current_user）",4,12,12,0,68.74,5238,1625,28.41
+2026-12-04T21:50:37,mt4-both-inkling2-mini,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://172.18.1.57:8081,4,0.0,base,multi_turn_base_52,1,False,0,"状態が模範解答と違う（VehicleControlAPI.engine_state,brakePedalStatus）",4,2,2,0,10.71,5554,286,51.96
+2026-12-04T21:51:22,mt4-both-inkling2-mini,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,4,0.0,base,multi_turn_base_163,1,True,,,2,5,4,0,59.25,4664,729,27.04
+2026-12-04T21:51:29,mt4-both-inkling2-mini,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://172.18.1.57:8081,4,0.0,base,multi_turn_base_190,1,False,0,"状態が模範解答と違う（TravelAPI.credit_card_list,booking_record）",5,2,3,0,7.03,5467,283,51.65
+2026-12-04T21:51:48,mt4-both-inkling2-mini,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,4,0.0,base,multi_turn_base_80,1,True,,,5,14,11,0,110.71,7139,1027,27.76
+2026-12-04T21:51:59,mt4-both-inkling2-mini,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,4,0.0,base,multi_turn_base_90,1,True,,,4,18,15,0,132.83,7711,1805,29.92
+2026-12-04T21:52:01,mt4-both-inkling2-mini,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://172.18.1.57:8081,4,0.0,base,multi_turn_base_133,1,False,0,"模範解答の実行結果が含まれない（{""watchlist"": [""NVDA"", ""AAPL""]}）",2,4,5,0,12.89,4463,414,52.42
+2026-12-04T21:52:09,mt4-both-inkling2-mini,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,4,0.0,base,multi_turn_base_113,1,True,,,2,6,5,0,40.66,4211,370,15.75
+2026-12-04T21:52:18,mt4-both-inkling2-mini,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,4,0.0,base,multi_turn_base_141,1,True,,,5,14,10,0,101.17,5205,917,34.52
+2026-12-04T21:52:40,mt4-both-inkling2-mini,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,4,0.0,base,multi_turn_base_140,1,False,2,状態が模範解答と違う（TicketAPI.ticket_queue）,4,9,7,0,30.17,5104,712,35.95
+2026-12-04T21:52:46,mt4-both-inkling2-mini,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://172.18.1.57:8081,4,0.0,base,multi_turn_base_3,1,True,,,2,14,13,0,27.87,4176,617,32.41
+2026-12-04T21:52:48,mt4-both-inkling2-mini,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,4,0.0,base,multi_turn_base_195,1,False,2,呼ぶべきターンで1回も呼ばなかった,4,7,5,0,48.99,6619,930,25.46
+2026-12-04T21:52:50,mt4-both-inkling2-mini,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://172.18.1.57:8081,4,0.0,base,multi_turn_base_15,1,True,,,5,14,12,0,49.01,7294,1283,34.21
+2026-12-04T21:53:05,mt4-both-inkling2-mini,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,4,0.0,base,multi_turn_base_23,1,False,0,状態が模範解答と違う（GorillaFileSystem.root）,3,6,6,0,25.72,5070,414,22.78
+2026-12-04T21:53:15,mt4-both-inkling2-mini,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://172.18.1.57:8081,4,0.0,base,multi_turn_base_126,1,True,,,4,9,6,0,24.3,3526,527,30.7
+2026-12-04T21:53:21,mt4-both-inkling2-mini,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://172.18.1.57:8081,4,0.0,base,multi_turn_base_102,1,True,,,5,12,8,0,34.83,5294,709,24.88
+2026-12-04T21:53:39,mt4-both-inkling2-mini,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,4,0.0,base,multi_turn_base_85,1,True,,,2,11,11,0,33.73,4379,891,35.57
+2026-12-04T21:53:41,mt4-both-inkling2-mini,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://127.0.0.1:8080,4,0.0,base,multi_turn_base_0,1,True,,,4,22,19,0,53.18,6993,1306,33.66
+2026-12-04T21:53:50,mt4-both-inkling2-mini,unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS,http://172.18.1.57:8081,4,0.0,base,multi_turn_base_62,1,True,,,4,15,14,0,35.02,6216,1264,49.97
+2026-12-04T22:38:33,mt-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_98,1,True,,,3,10,8,0,12.64,4586,278,43.79
+2026-12-04T22:38:56,mt-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_194,1,True,,,6,13,7,0,23.09,3963,681,43.0
+2026-12-04T22:39:14,mt-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_107,1,True,,,5,11,6,0,17.29,2699,518,43.35
+2026-12-04T22:39:17,mt-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_10,1,False,0,状態が模範解答と違う（GorillaFileSystem.root）,5,2,1,0,3.76,2463,35,45.26
+2026-12-04T22:39:23,mt-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_66,1,False,1,状態が模範解答と違う（VehicleControlAPI.fuelLevel）,4,4,2,0,5.71,2615,104,44.54
+2026-12-04T22:39:37,mt-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_130,1,True,,,5,10,5,0,14.36,2562,407,43.7
+2026-12-04T22:39:48,mt-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_124,1,True,,,3,8,5,0,11.13,4110,279,43.59
+2026-12-04T22:40:05,mt-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_103,1,True,,,5,13,8,0,16.87,3465,443,43.82
+2026-12-04T22:40:15,mt-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_77,1,True,,,3,7,5,0,9.94,4231,216,43.67
+2026-12-04T22:40:25,mt-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_122,1,True,,,4,8,4,0,9.5,2328,243,44.27
+2026-12-04T22:40:34,mt-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_91,1,True,,,2,5,4,0,8.84,3465,206,43.48
+2026-12-04T22:40:50,mt-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_149,1,True,,,5,12,8,0,16.85,3491,446,43.57
+2026-12-04T22:41:08,mt-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_55,1,True,,,5,15,11,0,17.89,4351,438,43.96
+2026-12-04T22:41:27,mt-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_129,1,False,3,状態が模範解答と違う（TicketAPI.ticket_queue）,4,11,7,0,18.29,3737,539,43.29
+2026-12-04T22:41:59,mt-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_35,1,False,2,手数の上限（1ターン 20 手）,3,32,30,0,32.54,5436,804,44.09
+2026-12-04T22:42:15,mt-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_72,1,False,3,"模範解答の実行結果が含まれない（{""login_status"": true, ""message"": ""User 'USR005' logged in successfully.""}）",5,14,11,0,15.96,3937,400,43.93
+2026-12-04T22:42:22,mt-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_185,1,False,0,"模範解答の実行結果が含まれない（{""budget_limit"": 2000.0}）",3,3,2,0,6.69,3741,132,43.29
+2026-12-04T22:42:37,mt-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_24,1,True,,,4,12,8,0,15.57,4138,367,43.95
+2026-12-04T22:42:54,mt-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_158,1,True,,,3,9,6,1,16.08,3610,464,43.13
+2026-12-04T22:43:05,mt-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_64,1,True,,,2,9,7,0,11.17,2864,270,44.0
+2026-12-04T22:43:18,mt-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_136,1,True,,,4,10,6,0,13.37,4106,314,43.7
+2026-12-04T22:43:38,mt-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_154,1,True,,,5,11,6,0,20.17,4391,577,43.16
+2026-12-04T22:43:53,mt-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_37,1,False,0,手数の上限（1ターン 20 手）,3,20,20,0,15.05,3100,314,45.48
+2026-12-04T22:43:59,mt-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_79,1,False,1,"状態が模範解答と違う（VehicleControlAPI.engine_state,remainingUnlockedDoors,doorStatus,brakePedalStatus）",3,4,2,0,5.5,2528,115,44.1
+2026-12-04T22:44:07,mt-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_25,1,False,2,"模範解答の実行結果が含まれない（{""current_working_directory"": ""Research2023""}）",4,7,4,0,8.08,2751,196,44.11
+2026-12-04T22:44:21,mt-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_18,1,False,0,手数の上限（1ターン 20 手）,3,20,20,0,13.79,5042,228,46.23
+2026-12-04T22:44:30,mt-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_84,1,True,,,2,8,9,0,9.63,3002,291,43.94
+2026-12-04T22:44:42,mt-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_120,1,True,,,3,9,6,0,11.97,2375,307,43.89
+2026-12-04T22:45:01,mt-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_143,1,True,,,4,12,9,0,19.14,3561,551,43.51
+2026-12-04T22:45:17,mt-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_175,1,False,1,状態が模範解答と違う（TwitterAPI.tweets）,2,8,6,0,15.29,4898,400,43.02
+2026-12-04T22:45:35,mt-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_90,1,True,,,4,15,12,0,18.15,4701,434,43.7
+2026-12-04T22:45:47,mt-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_111,1,True,,,4,11,7,0,11.68,3304,334,43.92
+2026-12-04T22:46:05,mt-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_80,1,True,,,5,15,12,0,18.85,4846,433,43.84
+2026-12-04T22:46:28,mt-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_156,1,True,,,5,12,7,0,22.97,4896,675,42.87
+2026-12-04T22:46:42,mt-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_163,1,True,,,2,5,4,0,13.38,3350,380,42.96
+2026-12-04T22:46:55,mt-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_52,1,False,1,状態が模範解答と違う（VehicleControlAPI.destination）,4,10,8,0,13.02,4325,296,43.72
+2026-12-04T22:47:11,mt-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_141,1,True,,,5,12,7,0,15.98,3485,418,43.6
+2026-12-04T22:47:35,mt-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_190,1,True,,,5,11,7,0,24.1,4994,721,42.79
+2026-12-04T22:47:44,mt-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_113,1,True,,,2,5,4,0,9.24,2919,296,43.35
+2026-12-04T22:47:58,mt-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_133,1,True,,,2,7,6,0,14.39,3418,420,43.08
+2026-12-04T22:48:16,mt-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_195,1,True,,,4,11,8,0,17.32,4956,441,43.25
+2026-12-04T22:48:25,mt-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_15,1,False,0,状態が模範解答と違う（GorillaFileSystem.root）,5,4,3,0,9.49,4333,220,43.01
+2026-12-04T22:48:36,mt-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_140,1,True,,,4,9,5,0,10.97,3355,243,44.12
+2026-12-04T22:48:58,mt-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_3,1,False,1,手数の上限（1ターン 20 手）,2,22,21,0,21.52,3255,564,44.36
+2026-12-04T22:49:07,mt-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_23,1,True,,,3,8,5,0,9.54,3802,205,44.18
+2026-12-04T22:49:23,mt-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_102,1,True,,,5,10,5,0,15.45,3651,464,43.35
+2026-12-04T22:49:39,mt-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_0,1,False,0,手数の上限（1ターン 20 手）,4,20,20,0,16.22,4529,324,45.3
+2026-12-04T22:49:50,mt-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_126,1,True,,,4,9,5,0,10.97,2460,283,43.91
+2026-12-04T22:49:56,mt-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_85,1,False,0,"模範解答の実行結果が含まれない（{""canDrive"": false}）",2,3,3,0,5.59,2524,101,43.86
+2026-12-04T22:50:13,mt-gemma4-12b,unsloth/gemma-4-12b-it-GGUF:Q4_K_M,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_62,1,True,,,4,13,12,0,17.81,4022,473,43.57
+2026-12-04T23:05:57,mt-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_98,1,True,,,3,10,8,0,8.71,4599,305,72.54
+2026-12-04T23:06:09,mt-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_194,1,False,4,呼ぶべきターンで1回も呼ばなかった,6,10,5,0,12.55,3798,610,72.15
+2026-12-04T23:06:20,mt-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_107,1,True,,,5,11,6,0,10.89,2691,500,72.73
+2026-12-04T23:06:32,mt-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_10,1,False,1,状態が模範解答と違う（GorillaFileSystem.root）,5,23,21,0,11.69,3314,407,74.54
+2026-12-04T23:06:35,mt-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_66,1,False,1,状態が模範解答と違う（VehicleControlAPI.fuelLevel）,4,4,2,0,3.64,2623,110,73.59
+2026-12-04T23:06:45,mt-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_130,1,True,,,5,10,5,0,9.37,2564,408,72.99
+2026-12-04T23:06:51,mt-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_124,1,True,,,3,7,4,0,6.68,4054,255,72.5
+2026-12-04T23:07:03,mt-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_103,1,True,,,5,13,8,0,11.38,3471,489,72.84
+2026-12-04T23:07:10,mt-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_77,1,True,,,3,7,5,0,6.94,4245,241,72.92
+2026-12-04T23:07:16,mt-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_122,1,True,,,4,8,4,0,6.65,2336,257,73.51
+2026-12-04T23:07:21,mt-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_91,1,False,0,状態が模範解答と違う（MessageAPI.inbox）,2,4,4,0,4.37,3370,146,73.06
+2026-12-04T23:07:30,mt-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_149,1,True,,,5,12,8,0,9.54,3406,374,73.06
+2026-12-04T23:07:44,mt-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_55,1,True,,,5,15,11,0,13.18,4437,538,72.57
+2026-12-04T23:07:55,mt-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_129,1,False,3,状態が模範解答と違う（TicketAPI.ticket_queue）,4,11,7,0,11.59,3715,518,72.34
+2026-12-04T23:08:08,mt-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_35,1,True,,,3,18,15,0,12.66,4902,468,73.05
+2026-12-04T23:08:18,mt-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_72,1,False,3,"模範解答の実行結果が含まれない（{""login_status"": true, ""message"": ""User 'USR005' logged in successfully.""}）",5,14,11,0,10.27,3926,384,73.25
+2026-12-04T23:08:22,mt-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_185,1,False,0,"模範解答の実行結果が含まれない（{""budget_limit"": 2000.0}）",3,3,2,0,4.26,3741,133,72.41
+2026-12-04T23:08:29,mt-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_24,1,False,1,状態が模範解答と違う（GorillaFileSystem.root）,4,8,6,0,6.75,3838,244,72.96
+2026-12-04T23:08:39,mt-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_158,1,True,,,3,7,4,0,10.04,3471,484,72.37
+2026-12-04T23:08:46,mt-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_64,1,True,,,2,9,7,0,7.15,2863,287,73.23
+2026-12-04T23:08:55,mt-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_136,1,True,,,4,10,6,0,9.06,4131,340,72.77
+2026-12-04T23:09:09,mt-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_154,1,False,4,"模範解答の実行結果が含まれない（{""messages"": {""USR002"": [""My name is Alice. I want to connect.""], ""USR003"": [""Co）",5,14,9,0,13.85,4468,598,72.29
+2026-12-04T23:09:19,mt-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_37,1,False,0,手数の上限（1ターン 20 手）,3,20,20,0,9.8,3091,304,75.25
+2026-12-04T23:09:23,mt-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_79,1,False,1,"状態が模範解答と違う（VehicleControlAPI.engine_state,remainingUnlockedDoors,doorStatus,brakePedalStatus）",3,4,2,0,3.6,2530,100,73.87
+2026-12-04T23:09:28,mt-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_25,1,False,2,"模範解答の実行結果が含まれない（{""current_working_directory"": ""Research2023""}）",4,7,4,0,5.03,2751,200,73.54
+2026-12-04T23:09:37,mt-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_18,1,False,0,状態が模範解答と違う（GorillaFileSystem.root）,3,13,12,0,8.99,4445,306,73.35
+2026-12-04T23:09:43,mt-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_84,1,True,,,2,8,9,0,6.23,3002,278,73.33
+2026-12-04T23:09:51,mt-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_120,1,True,,,3,9,6,0,8.33,2432,364,73.03
+2026-12-04T23:10:03,mt-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_143,1,True,,,4,12,9,0,11.83,3546,534,72.38
+2026-12-04T23:10:13,mt-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_175,1,True,,,2,8,6,0,10.18,4966,426,71.64
+2026-12-04T23:10:25,mt-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_90,1,True,,,4,15,12,0,12.07,4710,451,72.8
+2026-12-04T23:10:32,mt-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_111,1,True,,,4,11,7,0,7.16,3285,285,73.78
+2026-12-04T23:10:44,mt-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_80,1,True,,,5,14,11,0,11.93,4836,444,72.78
+2026-12-04T23:11:00,mt-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_156,1,True,,,5,12,7,0,15.15,4915,704,71.8
+2026-12-04T23:11:08,mt-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_163,1,True,,,2,6,4,0,8.63,3350,406,71.98
+2026-12-04T23:11:18,mt-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_52,1,True,,,4,12,9,0,10.08,4596,364,72.6
+2026-12-04T23:11:29,mt-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_141,1,True,,,5,12,7,0,10.91,3517,450,72.56
+2026-12-04T23:11:46,mt-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_190,1,True,,,5,11,7,0,16.97,5082,832,71.35
+2026-12-04T23:11:52,mt-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_113,1,True,,,2,6,5,0,5.8,2948,284,72.42
+2026-12-04T23:11:58,mt-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_133,1,True,,,2,6,4,0,5.71,3068,216,72.47
+2026-12-04T23:12:09,mt-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_195,1,True,,,4,11,8,0,11.12,4952,437,72.16
+2026-12-04T23:12:19,mt-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_15,1,True,,,5,12,7,0,10.67,4777,391,72.56
+2026-12-04T23:12:28,mt-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_140,1,False,2,状態が模範解答と違う（TicketAPI.ticket_queue）,4,9,7,0,8.35,3556,397,72.57
+2026-12-04T23:12:41,mt-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_3,1,False,1,手数の上限（1ターン 20 手）,2,22,21,0,12.94,3432,505,74.02
+2026-12-04T23:12:47,mt-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_23,1,True,,,3,8,5,0,6.37,3802,205,73.37
+2026-12-04T23:12:59,mt-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_102,1,True,,,5,11,6,0,11.6,3720,509,72.21
+2026-12-04T23:13:11,mt-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_0,1,False,1,手数の上限（1ターン 20 手）,4,27,26,0,12.24,4798,326,75.62
+2026-12-04T23:13:19,mt-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_126,1,True,,,4,9,5,0,7.71,2474,308,73.28
+2026-12-04T23:13:22,mt-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_85,1,False,0,"模範解答の実行結果が含まれない（{""canDrive"": false}）",2,3,3,0,3.33,2524,101,73.42
+2026-12-04T23:13:33,mt-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_62,1,True,,,4,14,11,0,11.36,3978,457,72.74

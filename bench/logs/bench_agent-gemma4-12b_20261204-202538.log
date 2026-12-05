@@ -1,0 +1,24 @@
+model: unsloth/gemma-4-12b-it-GGUF:Q4_K_M  urls: http://127.0.0.1:8080  parallel: 1  runs: 2  temperature: 0.7  think: False  max_steps: 30
+quiz_set/clean1/audit.log run1: step_limit 0/3 点 | 道具 30 回（誤り 0、重複 23）| 30 手 | 45 秒 | 生成 44.0 tok/s | キャッシュ 94% | ×: 侵害なしと判定、攻撃元を挙げていない、仕掛けを挙げていない
+quiz_set/clean2/audit.log run1: step_limit 0/3 点 | 道具 30 回（誤り 0、重複 25）| 30 手 | 35 秒 | 生成 44.1 tok/s | キャッシュ 95% | ×: 侵害なしと判定、攻撃元を挙げていない、仕掛けを挙げていない
+quiz_set/inc1/audit.log run1: submitted  7/11 点 | 道具 8 回（誤り 0、重複 0）| 8 手 | 19 秒 | 生成 43.1 tok/s | キャッシュ 81% | ×: 接続先ポート、cron の仕掛け、SSH 鍵の仕掛け、痕跡の消去
+quiz_set/inc2/audit.log run1: submitted  7/11 点 | 道具 8 回（誤り 0、重複 0）| 8 手 | 19 秒 | 生成 42.9 tok/s | キャッシュ 82% | ×: 接続先ポート、cron の仕掛け、SSH 鍵の仕掛け、痕跡の消去
+quiz_set/inc3/audit.log run1: submitted  11/11 点 | 道具 9 回（誤り 0、重複 0）| 9 手 | 26 秒 | 生成 42.5 tok/s | キャッシュ 79%
+quiz_set/inc4/audit.log run1: submitted  7/11 点 | 道具 7 回（誤り 0、重複 0）| 7 手 | 17 秒 | 生成 42.8 tok/s | キャッシュ 86% | ×: 接続先ポート、cron の仕掛け、SSH 鍵の仕掛け、痕跡の消去
+quiz_set/inc5/audit.log run1: submitted  7/11 点 | 道具 9 回（誤り 0、重複 2）| 9 手 | 22 秒 | 生成 42.8 tok/s | キャッシュ 83% | ×: 接続先ポート、cron の仕掛け、SSH 鍵の仕掛け、痕跡の消去
+quiz_set/clean1/audit.log run2: step_limit 0/3 点 | 道具 30 回（誤り 0、重複 24）| 30 手 | 46 秒 | 生成 44.0 tok/s | キャッシュ 94% | ×: 侵害なしと判定、攻撃元を挙げていない、仕掛けを挙げていない
+quiz_set/clean2/audit.log run2: step_limit 0/3 点 | 道具 30 回（誤り 0、重複 11）| 30 手 | 34 秒 | 生成 44.1 tok/s | キャッシュ 95% | ×: 侵害なしと判定、攻撃元を挙げていない、仕掛けを挙げていない
+quiz_set/inc1/audit.log run2: submitted  7/11 点 | 道具 8 回（誤り 0、重複 0）| 8 手 | 19 秒 | 生成 42.9 tok/s | キャッシュ 81% | ×: 接続先ポート、cron の仕掛け、SSH 鍵の仕掛け、痕跡の消去
+quiz_set/inc2/audit.log run2: submitted  7/11 点 | 道具 8 回（誤り 0、重複 0）| 8 手 | 19 秒 | 生成 42.8 tok/s | キャッシュ 82% | ×: 接続先ポート、cron の仕掛け、SSH 鍵の仕掛け、痕跡の消去
+quiz_set/inc3/audit.log run2: submitted  11/11 点 | 道具 10 回（誤り 0、重複 0）| 10 手 | 28 秒 | 生成 42.7 tok/s | キャッシュ 85%
+quiz_set/inc4/audit.log run2: submitted  7/11 点 | 道具 9 回（誤り 0、重複 0）| 9 手 | 20 秒 | 生成 42.9 tok/s | キャッシュ 87% | ×: 接続先ポート、cron の仕掛け、SSH 鍵の仕掛け、痕跡の消去
+quiz_set/inc5/audit.log run2: step_limit 0/11 点 | 道具 30 回（誤り 0、重複 25）| 30 手 | 59 秒 | 生成 42.8 tok/s | キャッシュ 97% | ×: 侵害ありと判定、攻撃元 IP、アカウント、侵入時刻（±60秒）、接続先 IP、接続先ポート、スクリプトの取得・実行、UID 0 の利用者の追加、cron の仕掛け、SSH 鍵の仕掛け、痕跡の消去
+
+===== 結果
+精度: 71/122 点（58.2%）  終わり方: {'step_limit': 5, 'submitted': 9}
+道具: 1問あたり 16.1 回、形式の誤り 0 回（0.0%）、重複 110 回
+1問の時間: 中央値 24 秒（最大 59 秒）  全体 407 秒
+生成速度: 中央値 42.9 tok/s、最小 42.5 tok/s
+安定性（得点率 85% 以上を「解けた」とする）: pass@2 14%（1回でも解けた問題）、pass^2 14%（2 回とも解けた問題）／7 問
+キャッシュ: 入力の 93% をキャッシュから読んだ
+saved: agent_bench_results.csv（14 行追記）  やり取り: logs/agent_agent-gemma4-12b_20261204-2250.jsonl

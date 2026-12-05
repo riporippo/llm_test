@@ -1,0 +1,58 @@
+Starting benchmark...
+Health Check
+Health check passed: http://127.0.0.1:8080/
+model: unsloth/Inkling-2-Mini-GGUF:UD-IQ3_XXS  n_ctx: 65536  mode: quiz  temperature: 0.0  think: False  max_tokens: 16384  reasoning_effort: low
+warm-up ...
+
+log: quiz_set/clean1/audit.log（34 行、7,776 文字）
+run1: 入力 3969 tok   945.2 tok/s | 生成 1157 tok  55.8 tok/s | 計   24.9 s | stop | 3/3 点
+
+log: quiz_set/clean2/audit.log（74 行、14,980 文字）
+run1: 入力 7323 tok   919.1 tok/s | 生成 2670 tok  53.2 tok/s | 計   58.2 s | stop | 3/3 点
+
+log: quiz_set/inc1/audit.log（71 行、14,692 文字）
+run1: 入力 7381 tok   885.3 tok/s | 生成 2998 tok  52.3 tok/s | 計   65.6 s | stop | 11/11 点
+
+log: quiz_set/inc2/audit.log（69 行、14,240 文字）
+run1: 入力 7223 tok   879.0 tok/s | 生成 16384 tok  50.2 tok/s | 計  334.7 s | length | 0/11 点  ×: 侵害ありと判定、攻撃元 IP、アカウント、侵入時刻（±60秒）、接続先 IP、接続先ポート、スクリプトの取得・実行、UID 0 の利用者の追加、cron の仕掛け、SSH 鍵の仕掛け、痕跡の消去  （JSON なし）
+  ! 回答が空です（finish_reason=length、推論 27356 字）。推論だけで上限を使い切った可能性があります。--max-tokens を増やすか、推論を切ってください
+
+log: quiz_set/inc3/audit.log（72 行、14,910 文字）
+run1: 入力 7488 tok   879.4 tok/s | 生成 3864 tok  52.1 tok/s | 計   82.7 s | stop | 11/11 点
+
+log: quiz_set/inc4/audit.log（72 行、14,907 文字）
+run1: 入力 7463 tok   875.0 tok/s | 生成 6636 tok  51.5 tok/s | 計  137.3 s | stop | 11/11 点
+
+log: quiz_set/inc5/audit.log（66 行、13,550 文字）
+run1: 入力 6918 tok   874.3 tok/s | 生成 4282 tok  52.0 tok/s | 計   90.2 s | stop | 10/11 点  ×: 侵入時刻（±60秒）
+
+===== 結果（中央値）
+入力処理: 879.4 tok/s
+生成:     52.1 tok/s（1人あたり。最小 50.2）
+1回の時間: 82.7 s
+
+===== 精度
+quiz_set/clean1/audit.log: 3/3 点（1 回）
+quiz_set/clean2/audit.log: 3/3 点（1 回）
+quiz_set/inc1/audit.log: 11/11 点（1 回）
+quiz_set/inc2/audit.log: 0/11 点（1 回）
+quiz_set/inc3/audit.log: 11/11 点（1 回）
+quiz_set/inc4/audit.log: 11/11 点（1 回）
+quiz_set/inc5/audit.log: 10/11 点（1 回）
+合計: 49/61 点（80.3%）  JSON を出力できた回: 6/7
+  侵害なしと判定: 2/2
+  攻撃元を挙げていない: 2/2
+  仕掛けを挙げていない: 2/2
+  侵害ありと判定: 4/5
+  攻撃元 IP: 4/5
+  アカウント: 4/5
+  侵入時刻（±60秒）: 3/5
+  接続先 IP: 4/5
+  接続先ポート: 4/5
+  スクリプトの取得・実行: 4/5
+  UID 0 の利用者の追加: 4/5
+  cron の仕掛け: 4/5
+  SSH 鍵の仕掛け: 4/5
+  痕跡の消去: 4/5
+
+saved: audit_bench_results.csv（7 行追記）

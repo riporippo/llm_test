@@ -1,0 +1,38 @@
+model: openbmb/MiniCPM5-15B-A2.5B-GGUF:Q4_K_M  urls: http://127.0.0.1:8080  parallel: 1  runs: 4  temperature: 0.7  think: True  max_steps: 30
+quiz_set/clean1/audit.log run1: submitted  3/3 点 | 道具 7 回（誤り 0、重複 0）| 3 手 | 12 秒 | 生成 134.8 tok/s | キャッシュ 48%
+quiz_set/clean2/audit.log run1: submitted  1/3 点 | 道具 13 回（誤り 4、重複 0）| 5 手 | 82 秒 | 生成 127.1 tok/s | キャッシュ 76% | ×: 侵害なしと判定、攻撃元を挙げていない
+quiz_set/inc1/audit.log run1: submitted  10/11 点 | 道具 11 回（誤り 0、重複 0）| 4 手 | 45 秒 | 生成 126.3 tok/s | キャッシュ 67% | ×: SSH 鍵の仕掛け
+quiz_set/inc2/audit.log run1: submitted  10/11 点 | 道具 10 回（誤り 0、重複 0）| 5 手 | 43 秒 | 生成 126.8 tok/s | キャッシュ 70% | ×: SSH 鍵の仕掛け
+quiz_set/inc3/audit.log run1: submitted  11/11 点 | 道具 7 回（誤り 0、重複 0）| 5 手 | 36 秒 | 生成 127.0 tok/s | キャッシュ 70%
+quiz_set/inc4/audit.log run1: submitted  11/11 点 | 道具 8 回（誤り 0、重複 0）| 5 手 | 28 秒 | 生成 127.1 tok/s | キャッシュ 70%
+quiz_set/inc5/audit.log run1: submitted  11/11 点 | 道具 10 回（誤り 0、重複 0）| 3 手 | 35 秒 | 生成 127.2 tok/s | キャッシュ 59%
+quiz_set/clean1/audit.log run2: submitted  3/3 点 | 道具 7 回（誤り 0、重複 0）| 5 手 | 11 秒 | 生成 130.8 tok/s | キャッシュ 73%
+quiz_set/clean2/audit.log run2: submitted  1/3 点 | 道具 9 回（誤り 0、重複 0）| 5 手 | 52 秒 | 生成 126.6 tok/s | キャッシュ 70% | ×: 侵害なしと判定、攻撃元を挙げていない
+quiz_set/inc1/audit.log run2: submitted  10/11 点 | 道具 8 回（誤り 0、重複 0）| 5 手 | 29 秒 | 生成 127.2 tok/s | キャッシュ 69% | ×: SSH 鍵の仕掛け
+quiz_set/inc2/audit.log run2: submitted  11/11 点 | 道具 11 回（誤り 0、重複 0）| 6 手 | 74 秒 | 生成 126.4 tok/s | キャッシュ 77%
+quiz_set/inc3/audit.log run2: submitted  11/11 点 | 道具 10 回（誤り 0、重複 0）| 6 手 | 34 秒 | 生成 127.9 tok/s | キャッシュ 77%
+quiz_set/inc4/audit.log run2: submitted  10/11 点 | 道具 12 回（誤り 0、重複 0）| 5 手 | 34 秒 | 生成 127.3 tok/s | キャッシュ 70% | ×: SSH 鍵の仕掛け
+quiz_set/inc5/audit.log run2: submitted  11/11 点 | 道具 7 回（誤り 0、重複 0）| 5 手 | 19 秒 | 生成 129.3 tok/s | キャッシュ 71%
+quiz_set/clean1/audit.log run3: submitted  3/3 点 | 道具 5 回（誤り 0、重複 0）| 3 手 | 7 秒 | 生成 133.5 tok/s | キャッシュ 65%
+quiz_set/clean2/audit.log run3: submitted  3/3 点 | 道具 9 回（誤り 0、重複 0）| 4 手 | 19 秒 | 生成 129.1 tok/s | キャッシュ 62%
+quiz_set/inc1/audit.log run3: submitted  11/11 点 | 道具 9 回（誤り 0、重複 0）| 5 手 | 37 秒 | 生成 128.1 tok/s | キャッシュ 69%
+quiz_set/inc2/audit.log run3: submitted  11/11 点 | 道具 8 回（誤り 0、重複 0）| 4 手 | 29 秒 | 生成 127.6 tok/s | キャッシュ 62%
+quiz_set/inc3/audit.log run3: submitted  10/11 点 | 道具 7 回（誤り 0、重複 0）| 5 手 | 35 秒 | 生成 127.5 tok/s | キャッシュ 70% | ×: SSH 鍵の仕掛け
+quiz_set/inc4/audit.log run3: submitted  11/11 点 | 道具 7 回（誤り 0、重複 0）| 5 手 | 34 秒 | 生成 127.1 tok/s | キャッシュ 71%
+quiz_set/inc5/audit.log run3: submitted  11/11 点 | 道具 8 回（誤り 0、重複 0）| 5 手 | 41 秒 | 生成 127.3 tok/s | キャッシュ 71%
+quiz_set/clean1/audit.log run4: submitted  3/3 点 | 道具 5 回（誤り 0、重複 0）| 5 手 | 10 秒 | 生成 132.6 tok/s | キャッシュ 78%
+quiz_set/clean2/audit.log run4: submitted  1/3 点 | 道具 9 回（誤り 0、重複 0）| 4 手 | 78 秒 | 生成 124.7 tok/s | キャッシュ 68% | ×: 侵害なしと判定、攻撃元を挙げていない
+quiz_set/inc1/audit.log run4: submitted  11/11 点 | 道具 13 回（誤り 0、重複 0）| 6 手 | 39 秒 | 生成 127.6 tok/s | キャッシュ 77%
+quiz_set/inc2/audit.log run4: submitted  11/11 点 | 道具 10 回（誤り 0、重複 0）| 5 手 | 41 秒 | 生成 128.0 tok/s | キャッシュ 70%
+quiz_set/inc3/audit.log run4: submitted  11/11 点 | 道具 18 回（誤り 0、重複 0）| 6 手 | 34 秒 | 生成 127.6 tok/s | キャッシュ 76%
+quiz_set/inc4/audit.log run4: submitted  11/11 点 | 道具 11 回（誤り 0、重複 0）| 5 手 | 29 秒 | 生成 127.3 tok/s | キャッシュ 70%
+quiz_set/inc5/audit.log run4: submitted  11/11 点 | 道具 11 回（誤り 0、重複 0）| 4 手 | 48 秒 | 生成 127.0 tok/s | キャッシュ 68%
+
+===== 結果
+精度: 233/244 点（95.5%）  終わり方: {'submitted': 28}
+道具: 1問あたり 9.3 回、形式の誤り 4 回（1.5%）、重複 0 回
+1問の時間: 中央値 35 秒（最大 82 秒）  全体 1015 秒
+生成速度: 中央値 127.3 tok/s、最小 124.7 tok/s
+安定性（得点率 85% 以上を「解けた」とする）: pass@4 100%（1回でも解けた問題）、pass^4 86%（4 回とも解けた問題）／7 問
+キャッシュ: 入力の 70% をキャッシュから読んだ
+saved: agent_bench_results.csv（28 行追記）  やり取り: logs/agent_agent-minicpm5-15b-a2.5b-think-r4_20261204-2156.jsonl
