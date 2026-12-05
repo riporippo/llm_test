@@ -499,3 +499,53 @@ datetime,label,model,url,parallel,temperature,category,id,run,ok,fail_turn,error
 2026-12-04T23:13:19,mt-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_126,1,True,,,4,9,5,0,7.71,2474,308,73.28
 2026-12-04T23:13:22,mt-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_85,1,False,0,"模範解答の実行結果が含まれない（{""canDrive"": false}）",2,3,3,0,3.33,2524,101,73.42
 2026-12-04T23:13:33,mt-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,1,0.0,base,multi_turn_base_62,1,True,,,4,14,11,0,11.36,3978,457,72.74
+2026-12-05T11:42:05,mt4-indep-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_98,1,True,,,3,10,8,0,12.73,4599,305,48.56
+2026-12-05T11:42:17,mt4-indep-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_194,1,True,,,6,13,7,0,24.73,4009,735,43.95
+2026-12-05T11:42:21,mt4-indep-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_107,1,True,,,5,11,6,0,16.0,2668,476,42.07
+2026-12-05T11:42:26,mt4-indep-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_66,1,False,1,状態が模範解答と違う（VehicleControlAPI.fuelLevel）,4,4,2,0,5.16,2623,110,44.79
+2026-12-05T11:42:35,mt4-indep-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_10,1,False,1,手数の上限（1ターン 20 手）,5,25,24,0,18.49,3337,350,36.11
+2026-12-05T11:42:41,mt4-indep-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_130,1,True,,,5,10,5,0,15.61,2528,363,32.56
+2026-12-05T11:42:47,mt4-indep-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_124,1,True,,,3,7,4,0,11.76,4054,255,34.55
+2026-12-05T11:42:56,mt4-indep-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_77,1,True,,,3,7,5,0,9.51,4245,241,51.67
+2026-12-05T11:43:01,mt4-indep-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_103,1,True,,,5,13,8,0,19.61,3486,504,40.83
+2026-12-05T11:43:07,mt4-indep-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_122,1,True,,,4,8,4,0,10.37,2342,263,41.84
+2026-12-05T11:43:09,mt4-indep-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_91,1,False,0,状態が模範解答と違う（MessageAPI.inbox）,2,4,4,0,7.58,3370,146,33.6
+2026-12-05T11:43:23,mt4-indep-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_149,1,True,,,5,12,8,0,16.03,3458,420,46.51
+2026-12-05T11:43:30,mt4-indep-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_55,1,True,,,5,15,11,0,21.11,4468,570,40.0
+2026-12-05T11:43:40,mt4-indep-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_129,1,False,3,状態が模範解答と違う（TicketAPI.ticket_queue）,4,11,7,0,17.63,3671,462,36.53
+2026-12-05T11:43:49,mt4-indep-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_35,1,True,,,3,18,15,0,19.35,4902,468,39.88
+2026-12-05T11:43:55,mt4-indep-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_185,1,False,0,"模範解答の実行結果が含まれない（{""budget_limit"": 2000.0}）",3,3,2,0,5.7,3741,133,41.75
+2026-12-05T11:43:58,mt4-indep-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_72,1,False,3,"模範解答の実行結果が含まれない（{""login_status"": true, ""message"": ""User 'USR005' logged in successfully.""}）",5,14,11,0,17.78,3928,386,39.49
+2026-12-05T11:44:05,mt4-indep-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_24,1,False,1,状態が模範解答と違う（GorillaFileSystem.root）,4,7,5,0,9.75,3779,212,34.77
+2026-12-05T11:44:13,mt4-indep-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_64,1,True,,,2,9,7,0,8.92,2856,266,52.5
+2026-12-05T11:44:17,mt4-indep-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_158,1,True,,,3,8,6,0,18.97,3570,530,35.79
+2026-12-05T11:44:27,mt4-indep-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_136,1,True,,,4,10,6,0,13.93,4131,340,38.54
+2026-12-05T11:44:40,mt4-indep-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_154,1,True,,,5,15,10,0,22.75,4555,605,39.25
+2026-12-05T11:44:42,mt4-indep-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_37,1,False,0,手数の上限（1ターン 20 手）,3,20,20,0,14.23,3091,304,48.13
+2026-12-05T11:44:45,mt4-indep-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_79,1,False,1,"状態が模範解答と違う（VehicleControlAPI.engine_state,remainingUnlockedDoors,doorStatus,brakePedalStatus）",3,4,2,0,5.36,2530,100,33.92
+2026-12-05T11:44:51,mt4-indep-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_25,1,False,2,"模範解答の実行結果が含まれない（{""current_working_directory"": ""Research2023""}）",4,7,4,0,9.2,2751,197,29.45
+2026-12-05T11:45:00,mt4-indep-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_84,1,True,,,2,8,9,0,9.27,3003,282,45.96
+2026-12-05T11:45:05,mt4-indep-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_18,1,False,0,手数の上限（1ターン 20 手）,3,20,20,0,19.35,4677,466,42.67
+2026-12-05T11:45:13,mt4-indep-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_120,1,True,,,3,9,6,0,12.99,2440,372,41.61
+2026-12-05T11:45:23,mt4-indep-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_143,1,True,,,4,12,9,0,18.56,3570,558,43.83
+2026-12-05T11:45:28,mt4-indep-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_175,1,True,,,2,8,6,0,14.93,4931,391,39.78
+2026-12-05T11:45:40,mt4-indep-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_111,1,True,,,4,11,7,0,12.46,3285,344,43.72
+2026-12-05T11:45:45,mt4-indep-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_90,1,True,,,4,15,12,0,22.2,4710,451,40.14
+2026-12-05T11:46:00,mt4-indep-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_80,1,True,,,5,14,11,0,19.31,4832,440,44.49
+2026-12-05T11:46:08,mt4-indep-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_156,1,True,,,5,12,7,0,22.71,4923,711,43.51
+2026-12-05T11:46:14,mt4-indep-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_163,1,True,,,2,6,4,0,14.1,3348,404,37.32
+2026-12-05T11:46:23,mt4-indep-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_52,1,True,,,4,12,9,0,14.95,4596,364,40.94
+2026-12-05T11:46:30,mt4-indep-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_141,1,True,,,5,12,7,0,16.35,3502,435,39.82
+2026-12-05T11:46:38,mt4-indep-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_113,1,True,,,2,6,5,0,7.84,2948,284,51.43
+2026-12-05T11:46:45,mt4-indep-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_133,1,True,,,2,6,4,0,7.29,3068,216,57.92
+2026-12-05T11:46:51,mt4-indep-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_190,1,True,,,5,11,7,0,28.3,5116,880,40.35
+2026-12-05T11:47:03,mt4-indep-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_195,1,True,,,4,11,8,0,17.72,4971,456,39.42
+2026-12-05T11:47:08,mt4-indep-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_15,1,True,,,5,12,7,0,16.6,4776,390,38.92
+2026-12-05T11:47:16,mt4-indep-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_140,1,False,2,状態が模範解答と違う（TicketAPI.ticket_queue）,4,9,7,0,13.34,3532,335,40.31
+2026-12-05T11:47:24,mt4-indep-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_3,1,False,1,状態が模範解答と違う（GorillaFileSystem.root）,2,14,12,0,15.95,3116,423,41.64
+2026-12-05T11:47:26,mt4-indep-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_23,1,True,,,3,8,5,0,9.48,3802,205,45.1
+2026-12-05T11:47:44,mt4-indep-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_102,1,True,,,5,11,6,0,19.7,3720,509,39.43
+2026-12-05T11:47:49,mt4-indep-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_0,1,True,,,4,24,20,0,22.93,4898,590,46.31
+2026-12-05T11:47:53,mt4-indep-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_85,1,False,0,"模範解答の実行結果が含まれない（{""canDrive"": false}）",2,3,3,0,4.46,2524,101,41.57
+2026-12-05T11:47:56,mt4-indep-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_126,1,True,,,4,9,5,0,12.72,2474,308,34.79
+2026-12-05T11:48:05,mt4-indep-gemma4-26b-a4b-iq4xs,unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS,http://127.0.0.1:8080,2,0.0,base,multi_turn_base_62,1,True,,,4,14,11,0,11.8,3976,455,72.22

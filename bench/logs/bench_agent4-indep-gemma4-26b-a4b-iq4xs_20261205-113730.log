@@ -1,0 +1,38 @@
+model: unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS  urls: http://127.0.0.1:8080  parallel: 2  runs: 4  temperature: 0.7  think: False  max_steps: 30
+quiz_set/clean1/audit.log run1: submitted  3/3 点 | 道具 7 回（誤り 0、重複 0）| 7 手 | 14 秒 | 生成 54.0 tok/s | キャッシュ 76%
+quiz_set/clean2/audit.log run1: step_limit 0/3 点 | 道具 30 回（誤り 0、重複 24）| 30 手 | 39 秒 | 生成 40.1 tok/s | キャッシュ 96% | ×: 侵害なしと判定、攻撃元を挙げていない、仕掛けを挙げていない
+quiz_set/inc1/audit.log run1: submitted  11/11 点 | 道具 10 回（誤り 0、重複 0）| 10 手 | 25 秒 | 生成 44.8 tok/s | キャッシュ 88%
+quiz_set/inc3/audit.log run1: submitted  11/11 点 | 道具 9 回（誤り 0、重複 0）| 9 手 | 26 秒 | 生成 48.9 tok/s | キャッシュ 85%
+quiz_set/inc2/audit.log run1: submitted  11/11 点 | 道具 10 回（誤り 0、重複 0）| 10 手 | 32 秒 | 生成 38.6 tok/s | キャッシュ 86%
+quiz_set/inc4/audit.log run1: submitted  11/11 点 | 道具 7 回（誤り 0、重複 0）| 7 手 | 21 秒 | 生成 39.0 tok/s | キャッシュ 81%
+quiz_set/clean1/audit.log run2: submitted  3/3 点 | 道具 9 回（誤り 0、重複 1）| 9 手 | 11 秒 | 生成 60.4 tok/s | キャッシュ 83%
+quiz_set/inc5/audit.log run1: submitted  11/11 点 | 道具 10 回（誤り 0、重複 0）| 10 手 | 33 秒 | 生成 35.9 tok/s | キャッシュ 86%
+quiz_set/clean2/audit.log run2: submitted  1/3 点 | 道具 24 回（誤り 0、重複 16）| 24 手 | 31 秒 | 生成 43.0 tok/s | キャッシュ 96% | ×: 侵害なしと判定、攻撃元を挙げていない
+quiz_set/inc1/audit.log run2: submitted  11/11 点 | 道具 10 回（誤り 0、重複 0）| 10 手 | 28 秒 | 生成 40.5 tok/s | キャッシュ 88%
+quiz_set/inc3/audit.log run2: submitted  11/11 点 | 道具 8 回（誤り 0、重複 0）| 8 手 | 21 秒 | 生成 48.6 tok/s | キャッシュ 83%
+quiz_set/inc2/audit.log run2: submitted  11/11 点 | 道具 10 回（誤り 0、重複 0）| 10 手 | 31 秒 | 生成 36.9 tok/s | キャッシュ 86%
+quiz_set/inc4/audit.log run2: submitted  11/11 点 | 道具 7 回（誤り 0、重複 0）| 7 手 | 21 秒 | 生成 39.5 tok/s | キャッシュ 81%
+quiz_set/clean1/audit.log run3: submitted  3/3 点 | 道具 12 回（誤り 0、重複 2）| 12 手 | 15 秒 | 生成 59.0 tok/s | キャッシュ 86%
+quiz_set/inc5/audit.log run2: submitted  11/11 点 | 道具 10 回（誤り 0、重複 0）| 10 手 | 35 秒 | 生成 32.6 tok/s | キャッシュ 86%
+quiz_set/inc1/audit.log run3: submitted  11/11 点 | 道具 10 回（誤り 0、重複 0）| 10 手 | 26 秒 | 生成 44.7 tok/s | キャッシュ 88%
+quiz_set/clean2/audit.log run3: step_limit 0/3 点 | 道具 30 回（誤り 0、重複 24）| 30 手 | 37 秒 | 生成 42.6 tok/s | キャッシュ 97% | ×: 侵害なしと判定、攻撃元を挙げていない、仕掛けを挙げていない
+quiz_set/inc2/audit.log run3: submitted  11/11 点 | 道具 10 回（誤り 0、重複 0）| 10 手 | 28 秒 | 生成 42.4 tok/s | キャッシュ 86%
+quiz_set/inc3/audit.log run3: submitted  11/11 点 | 道具 10 回（誤り 0、重複 0）| 10 手 | 29 秒 | 生成 39.9 tok/s | キャッシュ 88%
+quiz_set/inc4/audit.log run3: submitted  11/11 点 | 道具 7 回（誤り 0、重複 0）| 7 手 | 21 秒 | 生成 38.8 tok/s | キャッシュ 81%
+quiz_set/clean1/audit.log run4: submitted  3/3 点 | 道具 8 回（誤り 0、重複 1）| 8 手 | 10 秒 | 生成 58.4 tok/s | キャッシュ 81%
+quiz_set/inc5/audit.log run3: submitted  11/11 点 | 道具 10 回（誤り 0、重複 0）| 10 手 | 33 秒 | 生成 34.5 tok/s | キャッシュ 87%
+quiz_set/inc1/audit.log run4: submitted  11/11 点 | 道具 10 回（誤り 0、重複 0）| 10 手 | 25 秒 | 生成 45.6 tok/s | キャッシュ 88%
+quiz_set/clean2/audit.log run4: step_limit 0/3 点 | 道具 30 回（誤り 0、重複 24）| 30 手 | 37 秒 | 生成 39.5 tok/s | キャッシュ 97% | ×: 侵害なしと判定、攻撃元を挙げていない、仕掛けを挙げていない
+quiz_set/inc2/audit.log run4: submitted  11/11 点 | 道具 10 回（誤り 0、重複 0）| 10 手 | 27 秒 | 生成 42.5 tok/s | キャッシュ 86%
+quiz_set/inc3/audit.log run4: submitted  11/11 点 | 道具 10 回（誤り 0、重複 0）| 10 手 | 25 秒 | 生成 46.7 tok/s | キャッシュ 88%
+quiz_set/inc4/audit.log run4: submitted  11/11 点 | 道具 10 回（誤り 0、重複 0）| 10 手 | 26 秒 | 生成 48.0 tok/s | キャッシュ 88%
+quiz_set/inc5/audit.log run4: submitted  11/11 点 | 道具 10 回（誤り 0、重複 0）| 10 手 | 26 秒 | 生成 47.8 tok/s | キャッシュ 87%
+
+===== 結果
+精度: 233/244 点（95.5%）  終わり方: {'submitted': 25, 'step_limit': 3}
+道具: 1問あたり 12.1 回、形式の誤り 0 回（0.0%）、重複 92 回
+1問の時間: 中央値 26 秒（最大 39 秒）  全体 367 秒
+生成速度: 中央値 42.5 tok/s、最小 32.6 tok/s
+安定性（得点率 85% 以上を「解けた」とする）: pass@4 86%（1回でも解けた問題）、pass^4 86%（4 回とも解けた問題）／7 問
+キャッシュ: 入力の 90% をキャッシュから読んだ
+saved: agent_bench_results.csv（28 行追記）  やり取り: logs/agent_agent4-indep-gemma4-26b-a4b-iq4xs_20261205-1148.jsonl

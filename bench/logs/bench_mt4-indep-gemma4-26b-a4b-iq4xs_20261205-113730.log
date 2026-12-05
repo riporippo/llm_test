@@ -1,0 +1,62 @@
+model: unsloth/gemma-4-26B-A4B-it-GGUF:UD-IQ4_XS  urls: http://127.0.0.1:8080  問題: 50（base）× 1 回  parallel: 2  temperature: 0.0  think: False
+  1/50 ○ multi_turn_base_98 r1  手数 10  呼び出し 8  13 秒
+  2/50 ○ multi_turn_base_194 r1  手数 13  呼び出し 7  25 秒
+  3/50 ○ multi_turn_base_107 r1  手数 11  呼び出し 6  16 秒
+  4/50 × multi_turn_base_66 r1  手数 4  呼び出し 2  5 秒  ターン1: 状態が模範解答と違う（VehicleControlAPI.fuelLevel）
+  5/50 × multi_turn_base_10 r1  手数 25  呼び出し 24  18 秒  ターン1: 手数の上限（1ターン 20 手）
+  6/50 ○ multi_turn_base_130 r1  手数 10  呼び出し 5  16 秒
+  7/50 ○ multi_turn_base_124 r1  手数 7  呼び出し 4  12 秒
+  8/50 ○ multi_turn_base_77 r1  手数 7  呼び出し 5  10 秒
+  9/50 ○ multi_turn_base_103 r1  手数 13  呼び出し 8  20 秒
+  10/50 ○ multi_turn_base_122 r1  手数 8  呼び出し 4  10 秒
+  11/50 × multi_turn_base_91 r1  手数 4  呼び出し 4  8 秒  ターン0: 状態が模範解答と違う（MessageAPI.inbox）
+  12/50 ○ multi_turn_base_149 r1  手数 12  呼び出し 8  16 秒
+  13/50 ○ multi_turn_base_55 r1  手数 15  呼び出し 11  21 秒
+  14/50 × multi_turn_base_129 r1  手数 11  呼び出し 7  18 秒  ターン3: 状態が模範解答と違う（TicketAPI.ticket_queue）
+  15/50 ○ multi_turn_base_35 r1  手数 18  呼び出し 15  19 秒
+  16/50 × multi_turn_base_185 r1  手数 3  呼び出し 2  6 秒  ターン0: 模範解答の実行結果が含まれない（{"budget_limit": 2000.0}）
+  17/50 × multi_turn_base_72 r1  手数 14  呼び出し 11  18 秒  ターン3: 模範解答の実行結果が含まれない（{"login_status": true, "message": "User 'USR005' logged in successfully."}）
+  18/50 × multi_turn_base_24 r1  手数 7  呼び出し 5  10 秒  ターン1: 状態が模範解答と違う（GorillaFileSystem.root）
+  19/50 ○ multi_turn_base_64 r1  手数 9  呼び出し 7  9 秒
+  20/50 ○ multi_turn_base_158 r1  手数 8  呼び出し 6  19 秒
+  21/50 ○ multi_turn_base_136 r1  手数 10  呼び出し 6  14 秒
+  22/50 ○ multi_turn_base_154 r1  手数 15  呼び出し 10  23 秒
+  23/50 × multi_turn_base_37 r1  手数 20  呼び出し 20  14 秒  ターン0: 手数の上限（1ターン 20 手）
+  24/50 × multi_turn_base_79 r1  手数 4  呼び出し 2  5 秒  ターン1: 状態が模範解答と違う（VehicleControlAPI.engine_state,remainingUnlockedDoors,doorStatus,brakePedalStatus）
+  25/50 × multi_turn_base_25 r1  手数 7  呼び出し 4  9 秒  ターン2: 模範解答の実行結果が含まれない（{"current_working_directory": "Research2023"}）
+  26/50 ○ multi_turn_base_84 r1  手数 8  呼び出し 9  9 秒
+  27/50 × multi_turn_base_18 r1  手数 20  呼び出し 20  19 秒  ターン0: 手数の上限（1ターン 20 手）
+  28/50 ○ multi_turn_base_120 r1  手数 9  呼び出し 6  13 秒
+  29/50 ○ multi_turn_base_143 r1  手数 12  呼び出し 9  19 秒
+  30/50 ○ multi_turn_base_175 r1  手数 8  呼び出し 6  15 秒
+  31/50 ○ multi_turn_base_111 r1  手数 11  呼び出し 7  12 秒
+  32/50 ○ multi_turn_base_90 r1  手数 15  呼び出し 12  22 秒
+  33/50 ○ multi_turn_base_80 r1  手数 14  呼び出し 11  19 秒
+  34/50 ○ multi_turn_base_156 r1  手数 12  呼び出し 7  23 秒
+  35/50 ○ multi_turn_base_163 r1  手数 6  呼び出し 4  14 秒
+  36/50 ○ multi_turn_base_52 r1  手数 12  呼び出し 9  15 秒
+  37/50 ○ multi_turn_base_141 r1  手数 12  呼び出し 7  16 秒
+  38/50 ○ multi_turn_base_113 r1  手数 6  呼び出し 5  8 秒
+  39/50 ○ multi_turn_base_133 r1  手数 6  呼び出し 4  7 秒
+  40/50 ○ multi_turn_base_190 r1  手数 11  呼び出し 7  28 秒
+  41/50 ○ multi_turn_base_195 r1  手数 11  呼び出し 8  18 秒
+  42/50 ○ multi_turn_base_15 r1  手数 12  呼び出し 7  17 秒
+  43/50 × multi_turn_base_140 r1  手数 9  呼び出し 7  13 秒  ターン2: 状態が模範解答と違う（TicketAPI.ticket_queue）
+  44/50 × multi_turn_base_3 r1  手数 14  呼び出し 12  16 秒  ターン1: 状態が模範解答と違う（GorillaFileSystem.root）
+  45/50 ○ multi_turn_base_23 r1  手数 8  呼び出し 5  9 秒
+  46/50 ○ multi_turn_base_102 r1  手数 11  呼び出し 6  20 秒
+  47/50 ○ multi_turn_base_0 r1  手数 24  呼び出し 20  23 秒
+  48/50 × multi_turn_base_85 r1  手数 3  呼び出し 3  4 秒  ターン0: 模範解答の実行結果が含まれない（{"canDrive": false}）
+  49/50 ○ multi_turn_base_126 r1  手数 9  呼び出し 5  13 秒
+  50/50 ○ multi_turn_base_62 r1  手数 14  呼び出し 11  12 秒
+
+===== 正確さ
+  base          正答率  72.0%（50 回）  誤り: 状態が模範解答と違う 7、模範解答の実行結果が含まれない 4、手数の上限 3
+  道具: 1問あたり 8.0 回，実行できなかった呼び出し 0 回，最大の入力長 5116 トークン
+
+===== 速度
+  1問の時間: 中央値 15 秒，最大 28 秒
+  生成速度: 中央値 40.9 tok/s，最小 29.4 tok/s
+  全体: 50 回を 373 秒
+
+saved: multi_turn_bench_results.csv（50 行追記）  やり取り: /home/isl/llm_test/bench/logs/mt_mt4-indep-gemma4-26b-a4b-iq4xs_20261205-1141.jsonl

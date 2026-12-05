@@ -1,0 +1,4 @@
+datetime,stage,label,target,status,seconds
+2026-12-05T11:41:52,gemma4-26b-head-speed,tool4-indep-gemma4-26b-a4b-iq4xs,head,ok,256
+2026-12-05T11:48:05,gemma4-26b-head-speed,mt4-indep-gemma4-26b-a4b-iq4xs,head,ok,373
+2026-12-05T11:54:13,gemma4-26b-head-speed,agent4-indep-gemma4-26b-a4b-iq4xs,head,ok,367
